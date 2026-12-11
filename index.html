@@ -1248,7 +1248,7 @@ header{overflow:hidden}
       <a class="btn sm ghost" style="text-decoration:none" href="assets/Compendio_Tipologias_SOFIPOs.pdf#page=16" target="_blank" rel="noopener">Ficha 07 del compendio →</a>
     </div>
   </div>
-  <p class="note">Carlos, breve: 4 minutos, sin decir institución. Luego 6 minutos de comentarios de la UIF; el ejercicio ¿Quién está conectado? sólo si sobra tiempo. Remate para la UIF: cruzar contra los propios reportes previos es un control que hoy pocas SOFIPOS tienen automatizado, y la CNBV ya hace cruces de domicilio y teléfono en sus auditorías.</p>
+  <p class="note">Carlos, breve: 4 a 6 minutos, sin decir institución. Al terminar se pasa al bloque 4A: la palabra es de la UIF. Remate para la UIF: cruzar contra los propios reportes previos es un control que hoy pocas SOFIPOS tienen automatizado, y la CNBV ya hace cruces de domicilio y teléfono en sus auditorías.</p>
   <div class="aporte">
     <b>💬 Espacio de aporte</b> — ¿Su sistema cruza a los clientes contra los que ya reportó? ¿Y entre expedientes, o sólo dentro de cada cliente?
     <button class="btn sm" style="margin-top:8px" onclick="abrirAporte()">Capturar aporte</button>
@@ -1448,11 +1448,8 @@ header{overflow:hidden}
     <p style="font-size:21px;margin:0 0 8px"><b>¿Cómo espera la UIF que se reporte una suplantación, para que el reporte describa al presunto suplantador y no recaiga en la persona suplantada?</b></p>
     <p style="color:var(--tx2);margin:0">¿Y qué hace la institución cuando la persona suplantada reclama después? En el sector ya hay casos de víctimas que aparecen en incumplimiento en varias instituciones a la vez.</p>
   </div>
-  <p class="note">Irina, breve: 3 minutos. Maribel, las cuatro posturas en 3 minutos, sin atribución. Los 8 minutos restantes son de la UIF: se captura su respuesta.</p>
-  <div class="aporte">
-    <b>💬 Criterio de la UIF</b> — Lo que diga la autoridad se captura aquí y entra al estudio del sector sobre suplantación.
-    <button class="btn sm" style="margin-top:8px" onclick="abrirAporte('Propuesta a la UIF')">Capturar</button>
-  </div>
+  <p class="note">Irina, breve: 3 minutos. Maribel, las cuatro posturas en 3 minutos, sin atribución. Al terminar se pasa al bloque 3A: la palabra es de la UIF.</p>
+  
 </section>
 
 <!-- 24 LO QUE EL SECTOR PROPONE · CON LA UIF -->
@@ -1530,6 +1527,47 @@ header{overflow:hidden}
     </div>
   </div>
   <p class="note">Las fechas de abril siguen por confirmar dentro de AMSOFIPO: presentarlas como intención, no como compromiso.</p>
+</section>
+
+
+<!-- 26 · 3A COMENTARIOS DE LA UIF SOBRE SUPLANTACIÓN -->
+<section id="s26">
+  <div class="kicker">Bloque 3A · 8 minutos</div>
+  <h1>Comentarios de la UIF · Suplantación</h1>
+  <p class="lead">Espacio de la <b>Unidad de Inteligencia Financiera</b>. La Comisión escucha.</p>
+  <div class="card" style="border-color:var(--acc2);background:var(--panel2)">
+    <h3>Lo que le preguntamos</h3>
+    <ul style="font-size:20px">
+      <li><b>¿Cómo espera que se reporte una suplantación, para que el reporte describa al presunto suplantador y no recaiga en la víctima?</b></li>
+      <li>¿Qué hace la institución si reporta y la persona suplantada reclama después?</li>
+      <li>¿Cómo compartir patrones de suplantación entre instituciones sin compartir datos personales?</li>
+    </ul>
+  </div>
+  <p class="note">Maribel captura la respuesta. Si la UIF termina antes, se pasa al bloque 4.</p>
+  <div class="aporte">
+    <b>💬 Criterio de la UIF</b> — Lo que diga la autoridad se captura aquí y entra al estudio del sector sobre suplantación.
+    <button class="btn sm" style="margin-top:8px" onclick="abrirAporte('Propuesta a la UIF')">Capturar</button>
+  </div>
+</section>
+
+<!-- 27 · 4A COMENTARIOS DE LA UIF SOBRE CLIENTES VINCULADOS -->
+<section id="s27">
+  <div class="kicker">Bloque 4A · 6 minutos</div>
+  <h1>Comentarios de la UIF · Clientes vinculados</h1>
+  <p class="lead">Espacio de la <b>Unidad de Inteligencia Financiera</b>. La Comisión escucha.</p>
+  <div class="card" style="border-color:var(--acc2);background:var(--panel2)">
+    <h3>Lo que le preguntamos</h3>
+    <ul style="font-size:20px">
+      <li><b>¿Cómo prefiere recibir un reporte de clientes vinculados: uno solo con el grupo completo o uno por cliente?</b></li>
+      <li>¿Qué cruces espera que haga una SOFIPO entre expedientes y contra sus propios reportes previos?</li>
+    </ul>
+  </div>
+  <p class="note">Maribel captura la respuesta. Si sobra tiempo, se abre el ejercicio ¿Quién está conectado?</p>
+  <div class="aporte">
+    <b>💬 Criterio de la UIF</b> — Se captura y entra a la ficha de clientes vinculados.
+    <button class="btn sm" style="margin-top:8px" onclick="abrirAporte('Propuesta a la UIF')">Capturar</button>
+    <button class="btn sm ghost" style="margin-top:8px" onclick="go(14)">Ejercicio ¿Quién está conectado?</button>
+  </div>
 </section>
 
 <section id="s10">
@@ -1777,6 +1815,8 @@ const BLOQUES=[
  {id:23,n:'3', t:'Suplantación: la postura del sector', s:'Irina · Maribel'},
  {id:24,n:'5', t:'Lo que el sector propone a la UIF', s:'Comisión · UIF'},
  {id:25,n:'6', t:'Siguientes pasos y agenda 2027', s:'Miriam'},
+ {id:26,n:'3A', t:'Comentarios de la UIF · Suplantación', s:'UIF'},
+ {id:27,n:'4A', t:'Comentarios de la UIF · Vinculados', s:'UIF'},
  {id:10,n:'★', t:'Listas y jurisdicciones',  s:'Reserva'},
  {id:5, n:'5', t:'Cierre y siguientes pasos',s:''},
  {id:6, n:'⚡',t:'Generador de casos',        s:'Herramienta transversal'},
@@ -1828,8 +1868,8 @@ const SESIONES={
     kpi:[['4','sesiones de taller'],['9','tipologías en la consulta'],['2','casos del sector: digital y sucursales'],['1','objetivo: criterio de la UIF y agenda 2027']],
     herramientas:[],
     agenda:true,
-    tiempos:{22:5,16:7,23:14,18:12,24:14,25:8},
-    bloques:[0,22,16,23,18,24,25,21,11]}
+    tiempos:{22:5,16:7,23:6,26:8,18:6,27:6,24:14,25:8},
+    bloques:[0,22,16,23,26,18,27,24,25,21,11]}
 };
 
 const PADRON=['Miriam Chávez','Sandro','Ana Lidia','Andrea','Anel López','Carla','Carlos Cedillo','David','Eduardo Cedillo','Irina','Irving','Ivonne',
@@ -1936,7 +1976,7 @@ function aplicarSesion(){
     const b=BLOQUES.find(x=>x.id===id), m=minutosDe(id);
     if(id===0)return;
     const tip=TIPOLOGIAS.find(t=>t.sec===id);
-    const num=/^\d+$/.test(b.n);
+    const num=/^\d+A?$/.test(b.n);
     k.textContent=(m?(num?`Bloque ${b.n} · ${m} minutos`:`${b.t} · ${m} minutos`)
                    :(b.s||'Herramienta transversal'))+(tip?` · ${tip.nombre}`:'');
   });
