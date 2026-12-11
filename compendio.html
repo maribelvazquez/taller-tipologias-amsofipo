@@ -1,0 +1,543 @@
+<!DOCTYPE html><html lang="es-MX"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Compendio de Tipologías para SOFIPOs · Comisión de PLD AMSOFIPO</title><style>:root{--acc:#8B2A93;--acc2:#6F2693;--hdr1:#301457;--hdr2:#210E3A;--tx:#1C1026;--tx2:#4E3E60;--tx3:#7A6A8A;--line:#E2D8EC;--line2:#CDBBDE;--bg2:#F6F2FA;--ok:#0E7C5A;--warn:#A66A00}
+*{box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+@page{size:Letter;margin:15mm 14mm 16mm}
+@page:first{margin:0}
+body{margin:0;font-family:"Segoe UI",system-ui,-apple-system,Roboto,Helvetica,Arial,sans-serif;color:var(--tx);font-size:10.4pt;line-height:1.5;background:#fff}
+h1,h2,h3{margin:0;letter-spacing:-.01em}
+p{margin:4px 0}ul{margin:4px 0;padding-left:17px}li{margin:2px 0}
+.cover{height:279.4mm;width:215.9mm;background:linear-gradient(150deg,#3a1766 0%,#210E3A 55%,#150725 100%);color:#fff;padding:26mm 22mm;position:relative;break-after:page;overflow:hidden}
+.cover:after{content:"";position:absolute;right:-60mm;top:40mm;width:170mm;height:170mm;border-radius:50%;background:radial-gradient(circle,rgba(139,42,147,.55),rgba(139,42,147,0) 70%)}
+.clogo{height:20mm;position:relative;z-index:1}
+.ckick{margin-top:48mm;font-size:10pt;letter-spacing:.2em;text-transform:uppercase;color:#D9B8F0;font-weight:700;position:relative;z-index:1}
+.cover h1{font-size:40pt;line-height:1.05;margin:6mm 0 6mm;max-width:150mm;position:relative;z-index:1}
+.csub{font-size:14pt;color:rgba(255,255,255,.82);max-width:140mm;position:relative;z-index:1}
+.cstats{display:grid;grid-template-columns:repeat(4,1fr);gap:4mm;margin-top:18mm;max-width:160mm;position:relative;z-index:1}
+.cstats div{border-top:2px solid rgba(255,255,255,.35);padding-top:3mm}
+.cstats b{display:block;font-size:28pt;line-height:1}
+.cstats span{font-size:9pt;color:rgba(255,255,255,.75)}
+.cfoot{position:absolute;bottom:22mm;left:22mm;right:22mm;font-size:9.5pt;color:rgba(255,255,255,.75);border-top:1px solid rgba(255,255,255,.25);padding-top:4mm;z-index:1}
+.cfoot b{color:#fff}
+.pag,.tip{break-before:page}
+.kick{font-size:8.5pt;letter-spacing:.16em;text-transform:uppercase;color:var(--acc2);font-weight:700;margin-bottom:2mm}
+h1.big{font-size:24pt;margin-bottom:3mm}
+.lead{font-size:12pt;color:var(--tx2);margin-bottom:4mm}
+.banda{display:flex;gap:6mm;align-items:center;background:linear-gradient(110deg,#3a1766,#6F2693 70%,#8B2A93);color:#fff;border-radius:4mm;padding:6mm 7mm;margin-bottom:4mm}
+.banda.gris{background:linear-gradient(110deg,#2b2236,#4E3E60)}
+.banda .num{font-size:34pt;font-weight:800;line-height:1;opacity:.9;min-width:20mm}
+.banda .kick{color:#E6CCF5}
+.banda h1{font-size:21pt;line-height:1.1}
+.lema{font-size:11pt;color:rgba(255,255,255,.85);margin-top:1mm}
+.franja{display:grid;grid-template-columns:1.3fr 1.2fr 1.3fr .8fr;gap:3mm;margin-bottom:3mm;font-size:9pt}
+.franja>div{border:1px solid var(--line);border-radius:2.5mm;padding:2.5mm 3mm;background:#fff}
+.lbl{display:block;font-size:7.5pt;letter-spacing:.1em;text-transform:uppercase;color:var(--tx3);font-weight:700;margin:2.5mm 0 .8mm}
+.franja .lbl{margin-top:0}
+.chip{display:inline-block;border-radius:10px;padding:.5mm 2.5mm;font-size:8pt;font-weight:600;margin:.5mm 1mm .5mm 0}
+.chip.dig{background:#EDE3F5;color:#6F2693}.chip.amb{background:#F3EFF8;color:#4E3E60;border:1px solid var(--line2)}
+.chip.sis{background:#DDF3EA;color:#0E7C5A}.chip.ana{background:#FBEFD6;color:#8A5800}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:3mm}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:3mm}
+.card{border:1px solid var(--line);border-radius:3mm;padding:3.5mm 4.5mm;margin:0 0 3mm;break-inside:avoid;background:#fff}
+.card h2{font-size:11pt;color:var(--acc2);margin-bottom:1.5mm}
+.card.com{border-left:4px solid var(--acc);background:linear-gradient(90deg,#FBF4FD,#fff 45%);break-inside:auto}
+.card.uif{background:var(--bg2);border-color:var(--line2)}
+h2.sec{font-size:14pt;color:var(--tx);margin:6mm 0 3mm;padding-bottom:1.5mm;border-bottom:2px solid var(--acc2);break-after:avoid}
+.narr{background:var(--bg2);border-radius:2mm;padding:3mm 4mm;font-style:italic;color:var(--tx2);font-size:9.6pt}
+.nota{font-size:8.3pt;color:var(--tx3);margin-top:1.5mm}
+.vacio{color:var(--tx3);font-style:italic}
+.caso{border:1px solid var(--line2);border-radius:3mm;margin:0 0 4mm;overflow:hidden;break-inside:avoid}
+.caso-h{display:flex;gap:4mm;align-items:center;background:var(--bg2);padding:3mm 4.5mm;border-bottom:1px solid var(--line)}
+.caso.real .caso-h{border-left:5px solid var(--acc)}
+.caso.tipo .caso-h{border-left:5px solid #4E3E60}
+.caso.modus .caso-h{border-left:5px solid var(--warn)}
+.cid{font-weight:800;font-size:12pt;color:var(--acc2);background:#fff;border:1px solid var(--line2);border-radius:2mm;padding:1mm 2.5mm;white-space:nowrap}
+.ctag{font-size:7.8pt;letter-spacing:.08em;text-transform:uppercase;color:var(--tx3);font-weight:700}
+.caso h3{font-size:12pt;margin-top:.5mm}
+.caso-b{padding:2mm 4.5mm 3.5mm}
+.leccion{margin-top:2.5mm;background:#F0E6F7;border-radius:2mm;padding:2.5mm 3.5mm;font-size:9.6pt}
+.leccion b{color:var(--acc2)}
+.ej{border:1px dashed var(--line2);border-radius:3mm;padding:3mm 4.5mm;margin:0 0 3mm;break-inside:avoid}
+.ej h3{font-size:11pt;margin:.5mm 0 1mm}
+.clave{background:#F6F2FA;border-radius:2mm;padding:2mm 3mm;margin-top:2mm}
+.ap{border-bottom:1px solid var(--line);padding:1.8mm 0;break-inside:avoid}.ap:last-child{border-bottom:none}
+.at{display:inline-block;font-size:7pt;letter-spacing:.06em;text-transform:uppercase;font-weight:700;color:#fff;background:var(--acc2);border-radius:1.5mm;padding:.3mm 1.8mm;margin-right:2mm}
+.at.duda{background:var(--warn)}.at.param{background:#4E3E60}
+.who{font-size:8pt;color:var(--tx3);font-weight:600}
+.postura{margin-top:2mm}
+.pos{border:1px solid var(--line2);border-radius:3mm;padding:3mm 4mm;position:relative;break-inside:avoid;margin-bottom:3mm}
+.pn{position:absolute;top:3mm;right:4mm;font-size:20pt;font-weight:800;color:#E6D6F2}
+.pos h3{font-size:11.5pt;color:var(--acc2);margin-bottom:1mm}
+.cons{font-size:9pt;color:var(--tx2);border-top:1px solid var(--line);margin-top:2mm;padding-top:1.5mm}
+.pregunta{background:linear-gradient(110deg,#3a1766,#6F2693);color:#fff;border-radius:3mm;padding:4mm 5mm;margin:2mm 0 4mm;break-inside:avoid}
+.pregunta .lbl{color:#E6CCF5;margin-top:0}
+.pregunta p{font-size:11pt;font-weight:600;margin:1.5mm 0}
+.advert{border-left:4px solid var(--warn);background:#FFF8EA;border-radius:0 3mm 3mm 0;padding:3mm 4.5mm;margin:3mm 0}
+.advert.gris{border-color:var(--acc2);background:var(--bg2)}
+.tbl{width:100%;border-collapse:collapse;font-size:9pt;break-inside:auto}
+.tbl th{background:var(--acc2);color:#fff;text-align:left;font-size:7.8pt;letter-spacing:.05em;text-transform:uppercase;padding:2mm 2.5mm}
+.tbl td{border-bottom:1px solid var(--line);padding:2mm 2.5mm;vertical-align:top;color:var(--tx2)}
+.tbl tr{break-inside:avoid}
+.tbl small{color:var(--tx3)}
+.tn{font-weight:800;color:var(--acc2);font-size:11pt;white-space:nowrap}
+.tc{font-weight:800;text-align:center;color:var(--acc2)}
+.rad{min-width:32mm;white-space:nowrap}
+.mb{display:inline-block;width:20mm;height:2.2mm;background:#F0EAF6;border-radius:1mm;vertical-align:middle;overflow:hidden}
+.mb i{display:block;height:100%;background:linear-gradient(90deg,#8B2A93,#6F2693)}
+.mb i.g{background:#CDBBDE}
+.rb{display:grid;grid-template-columns:1fr 24mm 6mm;gap:2mm;align-items:center;font-size:9pt;margin:1mm 0}
+.rb .mb{width:100%}
+.legal{font-size:7.8pt;color:var(--tx3);border-top:1px solid var(--line);margin-top:6mm;padding-top:3mm}
+@media screen{body{background:#EDE8F2}.cover,.pag,.tip{width:215.9mm;margin:0 auto 8mm;background:#fff;box-shadow:0 2px 12px rgba(40,20,70,.15)}.pag,.tip{padding:15mm 14mm}.cover{margin-top:0}}
+.card.com h2{break-after:avoid}.card.com .ap:first-of-type{break-before:avoid}
+</style></head><body>
+<section class="cover">
+  <img src="assets/logo-amsofipo.png" class="clogo" alt="AMSOFIPO">
+  <div class="ckick">Comisión de Prevención de Lavado de Dinero</div>
+  <h1>Compendio de Tipologías para SOFIPOs</h1>
+  <p class="csub">Casos prácticos del sector, señales de alerta, parámetros y criterios de reporte construidos por los oficiales de cumplimiento en el Taller de Tipologías</p>
+  <div class="cstats">
+   <div><b>9</b><span>tipologías</span></div><div><b>11</b><span>casos prácticos</span></div><div><b>5</b><span>ejercicios del taller</span></div><div><b>14</b><span>instituciones en el Radar</span></div>
+  </div>
+  <div class="cfoot"><b>Diciembre de 2026</b> · Documento de trabajo para presentación a la Unidad de Inteligencia Financiera<br>Desarrollado por 360educa y Lexquo para la Comisión de PLD de AMSOFIPO</div>
+ </section><section class="pag">
+ <div class="kick">Presentación</div><h1 class="big">Del catálogo a la conducta</h1>
+ <p class="lead">Un oficial de cumplimiento no detecta tipologías: detecta personas que se comportan de cierta manera y cuentas que se mueven de cierta forma. Este compendio parte de ahí y de lo que los oficiales de las SOFIPOS han visto en su propia operación.</p>
+ <div class="g2">
+  <div class="card"><h2>Cómo se construyó</h2><ul>
+   <li><b>Sesión 1.</b> Metodología, cuentas mula y empresas fachada.</li>
+   <li><b>Sesión 2 · 10 de septiembre.</b> Un caso de tentativa, crédito con prepago atípico, beneficiario controlador oculto y listas.</li>
+   <li><b>11ª Convención · 30 de septiembre y 1 de octubre.</b> Radar de Tipologías y primer compendio de ocho fichas.</li>
+   <li><b>Sesión 3 · 12 de octubre.</b> Radar del comité, tentativas y clientes vinculados.</li>
+   <li><b>Sesión 4 · 12 de noviembre.</b> Suplantación de identidad: el debate del reporte.</li>
+  </ul></div>
+  <div class="card"><h2>Cómo leer cada tipología</h2><ul>
+   <li><b>La base:</b> cómo opera, por qué la SOFIPO es vulnerable, señales, parámetros, qué revisar y una narrativa de reporte.</li>
+   <li><b>Casos prácticos:</b> casos reales del sector, casos tipo que describió el comité y modus operandi reportados, con contexto, señales, análisis, decisión y lección.</li>
+   <li><b>Para practicar:</b> los ejercicios ficticios del taller.</li>
+   <li><b>Pendientes:</b> lo que el manual tiene que resolver y lo que se lleva a la UIF.</li>
+  </ul></div>
+ </div>
+ <div class="advert"><b>Una advertencia.</b> Una señal aislada no es una operación inusual. Lo que convierte una alerta en un reporte es la combinación de señales frente al perfil del cliente y la falta de una explicación razonable, documentada en el expediente.</div>
+ <div class="advert gris"><b>Anonimato.</b> Todos los casos se describen sin nombre de institución ni de personas y con los datos que podrían identificar a alguien generalizados. Los ejercicios del taller son ficticios.</div>
+ </section><section class="pag">
+ <div class="kick">Mapa</div><h1 class="big">Las tipologías de un vistazo</h1>
+ <table class="tbl"><thead><tr><th></th><th>Tipología</th><th>Canal más expuesto</th><th>Detección</th><th>Radar · comité / Convención</th><th>Casos</th></tr></thead><tbody><tr><td class="tn">01</td><td><b>Cuentas mula</b><br><small>Redes de cuentas de paso que reciben y dispersan recursos ajenos</small></td><td><span class="chip dig">Canal digital</span></td><td><span class="chip sis">La detecta el sistema</span></td><td class="rad"><span class="mb"><i class="" style="width:28.57142857142857%"></i></span> <small>4/14</small><br><span class="mb"><i class="g" style="width:12.5%"></i></span> <small>1/8</small></td><td class="tc">2</td></tr><tr><td class="tn">02</td><td><b>Empresas fachada</b><br><small>Personas morales con expediente impecable y sin operación real</small></td><td><span class="chip amb">Digital y sucursales</span></td><td><span class="chip ana">La detecta el analista</span></td><td class="rad"><span class="mb"><i class="" style="width:7.142857142857142%"></i></span> <small>1/14</small><br><span class="mb"><i class="g" style="width:25%"></i></span> <small>2/8</small></td><td class="tc">1</td></tr><tr><td class="tn">03</td><td><b>Tentativas</b><br><small>El cliente se retira cuando se le pide el origen de los recursos</small></td><td><span class="chip amb">Digital y sucursales</span></td><td><span class="chip ana">La detecta el analista</span></td><td class="rad"><span class="mb"><i class="" style="width:28.57142857142857%"></i></span> <small>4/14</small><br><span class="mb"><i class="g" style="width:37.5%"></i></span> <small>3/8</small></td><td class="tc">3</td></tr><tr><td class="tn">04</td><td><b>Pago anticipado atípico de crédito</b><br><small>El crédito como vehículo para dar apariencia lícita a los recursos</small></td><td><span class="chip amb">Digital y sucursales</span></td><td><span class="chip sis">La detecta el sistema</span></td><td class="rad"><span class="mb"><i class="" style="width:42.857142857142854%"></i></span> <small>6/14</small><br><span class="mb"><i class="g" style="width:37.5%"></i></span> <small>3/8</small></td><td class="tc">2</td></tr><tr><td class="tn">05</td><td><b>Tercero que opera la cuenta</b><br><small>El titular es formal; quien decide y se beneficia es otra persona</small></td><td><span class="chip amb">Digital y sucursales</span></td><td><span class="chip ana">La detecta el analista</span></td><td class="rad"><span class="mb"><i class="" style="width:28.57142857142857%"></i></span> <small>4/14</small><br><span class="mb"><i class="g" style="width:12.5%"></i></span> <small>1/8</small></td><td class="tc">1</td></tr><tr><td class="tn">06</td><td><b>Suplantación e identidad sintética</b><br><small>Cuentas y créditos abiertos con una identidad que no es la del cliente</small></td><td><span class="chip dig">Canal digital</span></td><td><span class="chip sis">La detecta el sistema</span></td><td class="rad"><span class="mb"><i class="" style="width:28.57142857142857%"></i></span> <small>4/14</small><br><span class="mb"><i class="g" style="width:0%"></i></span> <small>—</small></td><td class="tc">4</td></tr><tr><td class="tn">07</td><td><b>Clientes vinculados no declarados</b><br><small>Varias personas que aparentan ser independientes y operan como grupo</small></td><td><span class="chip amb">Digital y sucursales</span></td><td><span class="chip sis">La detecta el sistema</span></td><td class="rad"><span class="mb"><i class="" style="width:0%"></i></span> <small>0/14</small><br><span class="mb"><i class="g" style="width:25%"></i></span> <small>2/8</small></td><td class="tc">2</td></tr><tr><td class="tn">08</td><td><b>Cuentas dormidas que se reactivan</b><br><small>Una cuenta sin movimiento que de pronto mueve montos altos</small></td><td><span class="chip amb">Digital y sucursales</span></td><td><span class="chip sis">La detecta el sistema</span></td><td class="rad"><span class="mb"><i class="" style="width:0%"></i></span> <small>0/14</small><br><span class="mb"><i class="g" style="width:12.5%"></i></span> <small>1/8</small></td><td class="tc">0</td></tr><tr><td class="tn">09</td><td><b>Beneficiario controlador oculto</b><br><small>El expediente está completo en lo formal y no llega al dueño del dinero</small></td><td><span class="chip amb">Digital y sucursales</span></td><td><span class="chip ana">La detecta el analista</span></td><td class="rad"><span class="mb"><i class="" style="width:0%"></i></span> <small>—</small><br><span class="mb"><i class="g" style="width:0%"></i></span> <small>—</small></td><td class="tc">1</td></tr></tbody></table>
+ <p class="nota">Barras moradas: instituciones del comité que la vieron en el último año (14 respuestas). Barras grises: Radar de la Convención (8 respuestas). Si en su institución una tipología marcada como «sistema» sólo la detectan analistas, ahí hay una oportunidad de parametrización.</p>
+ <h2 class="sec">Índice de casos prácticos</h2>
+ <table class="tbl"><thead><tr><th>Caso</th><th>Título</th><th>Tipología</th><th>Modelo</th><th>Tipo</th></tr></thead><tbody><tr><td class="tn">C-01</td><td>El prospecto que quería recibir cientos de millones por la venta de un terreno</td><td>Tentativas</td><td>SOFIPO 100 % digital</td><td>Caso del sector</td></tr><tr><td class="tn">C-02</td><td>La persona políticamente expuesta que no correspondía a su credencial</td><td>Suplantación e identidad sintética</td><td>SOFIPO 100 % digital</td><td>Caso del sector</td></tr><tr><td class="tn">C-03</td><td>El promotor que pasaba la biometría con su propia cara</td><td>Suplantación e identidad sintética</td><td>SOFIPO con promotores</td><td>Caso del sector</td></tr><tr><td class="tn">C-04</td><td>La pensionada con efectivo y un familiar ya reportado</td><td>Clientes vinculados no declarados</td><td>SOFIPO con sucursales</td><td>Caso del sector</td></tr><tr><td class="tn">C-05</td><td>El prepago que parecía atípico y tenía explicación</td><td>Pago anticipado atípico de crédito</td><td>SOFIPO con sucursales</td><td>Caso del sector</td></tr><tr><td class="tn">C-06</td><td>Entra el máximo y sale, mes tras mes</td><td>Cuentas mula</td><td>SOFIPO digital con cuentas de nivel limitado</td><td>Caso tipo del comité</td></tr><tr><td class="tn">C-07</td><td>El cliente que quiso subir de nivel y desapareció</td><td>Tentativas</td><td>SOFIPOS digitales con cuenta simplificada</td><td>Caso tipo del comité</td></tr><tr><td class="tn">C-08</td><td>La inversión fondeada desde cuentas que no eran del cliente</td><td>Tercero que opera la cuenta</td><td>SOFIPO</td><td>Caso del sector</td></tr><tr><td class="tn">C-09</td><td>Actas de nacimiento recientes en las últimas fojas</td><td>Suplantación e identidad sintética</td><td>Todo el sector</td><td>Modus operandi reportado</td></tr><tr><td class="tn">C-10</td><td>Nacionalidad obtenida por un reconocimiento de paternidad</td><td>Suplantación e identidad sintética</td><td>Todo el sector</td><td>Modus operandi reportado</td></tr><tr><td class="tn">C-11</td><td>El prospecto de crédito que no pasó del primer filtro</td><td>Tentativas</td><td>SOFIPO con sucursales (crédito)</td><td>Caso tipo del comité</td></tr></tbody></table>
+ </section><section class="tip">
+ <div class="banda"><div class="num">01</div><div><div class="kick">Tipología 01</div><h1>Cuentas mula</h1><p class="lema">Redes de cuentas de paso que reciben y dispersan recursos ajenos</p></div></div>
+ <div class="franja">
+  <div><span class="chip dig">Canal digital</span> <span class="chip sis">La detecta el sistema</span></div>
+  <div><span class="lbl">Delito precedente frecuente</span> Fraude, extorsión, venta ilícita</div>
+  <div><span class="lbl">Visto en el último año</span> Comité <b>4/14</b> · Convención <b>1/8</b></div>
+  <div><span class="lbl">Casos en este compendio</span> <b>2</b></div>
+ </div>
+ <div class="g2">
+  <div class="card"><h2>Cómo opera</h2><p>Personas reclutadas, pagadas o engañadas prestan o venden su cuenta para recibir recursos de terceros y moverlos de inmediato. La cuenta recibe abonos de ordenantes sin relación entre sí y en pocas horas los transfiere o retira hasta dejar el saldo cerca de cero. Las redes abren cuentas en ráfaga, con perfiles parecidos, y las abandonan cuando una institución las bloquea.</p></div>
+  <div class="card"><h2>Por qué la SOFIPO es vulnerable</h2><p>La apertura remota ágil, las cuentas de nivel básico con límites que se usan en serie y las transferencias 24 horas hacen de la SOFIPO digital un punto de paso atractivo. En la SOFIPO con sucursales, el riesgo aparece cuando la red recluta clientes locales y los acompaña a abrir la cuenta.</p></div>
+ </div>
+ <div class="card"><h2>Señales de alerta</h2><div class="g2"><div><div class="lbl">En el comportamiento del cliente</div><ul><li>La cuenta se abre desde el mismo dispositivo, red o número que otras cuentas.</li><li>La ocupación y el ingreso declarados no explican el volumen que recibe.</li><li>El titular no sabe explicar quién le deposita ni para qué.</li><li>Cambia teléfono o correo poco después de abrir la cuenta.</li><li>Sesiones simultáneas o accesos desde ubicaciones lejanas a su domicilio.</li></ul></div><div><div class="lbl">En las operaciones</div><ul><li>Muchos ordenantes distintos, sin relación con el titular ni entre sí.</li><li>Lo que entra sale en menos de 24 a 48 horas y el saldo queda mínimo.</li><li>Montos redondos o apenas por debajo de los límites de la cuenta.</li><li>Retiros en cajero justo después de cada abono.</li><li>Volumen alto en las primeras semanas de una cuenta nueva.</li></ul></div></div></div>
+ <div class="g2">
+  <div class="card"><h2>Parámetros de referencia</h2><ul><li>10 o más ordenantes distintos en 7 días, en cuentas con menos de 90 días de antigüedad.</li><li>90 % o más de lo recibido transferido o retirado en 48 horas.</li><li>Un mismo identificador de dispositivo asociado a 3 o más cuentas.</li></ul><p class="nota">Ilustrativos: cada institución los calibra con su matriz de riesgo.</p></div>
+  <div class="card"><h2>Qué revisar antes de decidir</h2><ul><li>Vínculos por dispositivo, teléfono, correo y cuenta destino con otros clientes.</li><li>Reclamaciones de fraude o solicitudes de otras instituciones sobre los abonos.</li><li>A dónde va el dinero: si varias cuentas convergen en un destino, hay red.</li><li>Si el titular es víctima o participante; cambia la acción a tomar.</li></ul></div>
+ </div>
+ <div class="card"><h2>Cómo narrarlo en el reporte</h2><div class="narr">Cuenta de nivel básico abierta por canal digital el 3 de marzo, cliente de 21 años, estudiante, ingreso declarado de $6,000. Entre el 10 y el 24 de marzo recibió 38 transferencias de 31 ordenantes distintos por $412,300 y transfirió el 97 % a tres cuentas de otra institución en menos de 24 horas por abono. El dispositivo de alta es el mismo que el de otras cuatro cuentas abiertas en la misma semana. Dos ordenantes reclamaron fraude.</div><p class="nota">Narrativa ilustrativa. Referencia: GAFI, Illicit Financial Flows from Cyber-Enabled Fraud (2023).</p></div>
+ <h2 class="sec">Casos prácticos</h2><article class="caso tipo">
+  <div class="caso-h"><span class="cid">C-06</span><div><div class="ctag">Caso tipo del comité · SOFIPO digital con cuentas de nivel limitado · Sesión 3</div><h3>Entra el máximo y sale, mes tras mes</h3></div></div>
+  <div class="caso-b">
+   <div class="g2">
+    <div><div class="lbl">Contexto</div><p>Una institución que opera cuentas de nivel limitado, con la intención de abrir productos de mayor nivel.</p><div class="lbl">Cómo se detectó</div><p>Monitoreo transaccional del comportamiento mensual de cada cuenta.</p></div>
+    <div><div class="lbl">Señales</div><ul><li>Cada mes ingresa el máximo permitido por el nivel de la cuenta.</li><li>Lo que entra sale casi de inmediato.</li><li>El patrón se repite todos los meses.</li></ul></div>
+   </div>
+   <div class="lbl">Análisis</div><p>Es el comportamiento típico de una mula financiera en cuentas de nivel limitado: el producto le queda chico al cliente, y no por crecimiento legítimo.</p>
+   <div class="lbl">Qué se decidió</div><p>Respuesta escalonada: invitar al cliente a completar el expediente del siguiente nivel y restringir los depósitos hasta que lo haga. Si no lo completa y el riesgo crece, bloqueo operativo, reporte de operación inusual y paso a riesgo alto con debida diligencia reforzada, validación independiente y conocimiento del Comité.</p>
+   <div class="leccion"><b>Lección para el sector.</b> El monitoreo debe detectar al cliente cuyo perfil transaccional ya rebasó su producto, y concatenar la alerta con medidas de expediente, riesgo y seguimiento del Comité.</div>
+  </div></article>
+ 
+ <h2 class="sec">Para practicar</h2><article class="ej"><div class="ctag">Ejercicio del taller · Sesión 1 · caso ficticio</div><h3>E-1 · La red de doce cuentas</h3><p>Doce cuentas simplificadas creadas por canal digital en menos de 90 minutos. Varias altas comparten geolocalización, dispositivo o rango de IP. Llegan depósitos fraccionados que rozan el umbral; el mismo monto entra y sale por SPEI en horas, salta de cuenta en cuenta y todo converge en una cuenta concentradora.</p><p class="clave"><b>La clave.</b> La sola apertura de cuentas no hace el caso: lo construye el cruce. Se alerta sobre el grupo y se narra el anillo completo en un solo reporte.</p></article>
+ <div class="card com"><h2>Lo que aportó el comité</h2><div class="ap"><span class="at param">Parámetro</span>Elementos que conviene cruzar: las cuentas que fondean y las contrapartes detrás de ellas, fechas de las transacciones, geolocalización, IP y noticias negativas.<div class="who">SOFIPO digital · sesión 3</div></div><div class="ap"><span class="at senal">Señal</span>En cuentas de nivel limitado, el patrón de mula es mensual y repetido: entra el máximo permitido y sale casi de inmediato, mes tras mes.<div class="who">SOFIPO digital · sesión 3</div></div><div class="ap"><span class="at reco">Práctica</span>Respuesta escalonada: cuando el perfil se sale del producto, pedir que complete el expediente del siguiente nivel; si no lo hace y el riesgo crece, bloqueo operativo, reporte de operación inusual y paso a riesgo alto con debida diligencia reforzada.<div class="who">SOFIPO digital · sesión 3</div></div><div class="ap"><span class="at reco">Práctica</span>Alertar sobre grupos de cuentas, no sobre cuentas aisladas; ventana corta de 24 a 72 horas para captar el efecto de cuenta puente; narrar el anillo completo en un solo reporte.<div class="who">Criterio de trabajo del taller · sesión 1</div></div></div>
+ <div class="g2">
+  <div class="card"><h2>Lo que el manual tiene que resolver</h2><ul><li>Cuándo el titular es víctima (le vendieron o engañaron) y cuándo participante, y cómo cambia el reporte.</li></ul></div>
+  <div class="card uif"><h2>Para llevar a la UIF</h2><p class="vacio">Sin propuesta específica todavía.</p></div>
+ </div>
+ </section><section class="tip">
+ <div class="banda"><div class="num">02</div><div><div class="kick">Tipología 02</div><h1>Empresas fachada</h1><p class="lema">Personas morales con expediente impecable y sin operación real</p></div></div>
+ <div class="franja">
+  <div><span class="chip amb">Digital y sucursales</span> <span class="chip ana">La detecta el analista</span></div>
+  <div><span class="lbl">Delito precedente frecuente</span> Defraudación fiscal, corrupción, lavado de terceros</div>
+  <div><span class="lbl">Visto en el último año</span> Comité <b>1/14</b> · Convención <b>2/8</b></div>
+  <div><span class="lbl">Casos en este compendio</span> <b>1</b></div>
+ </div>
+ <div class="g2">
+  <div class="card"><h2>Cómo opera</h2><p>La empresa existe en papel: acta, RFC, domicilio y apoderado en orden. Pero no produce ni vende: sirve para simular ingresos, emitir comprobantes, recibir recursos y repartirlos entre personas físicas u otras empresas. Suele operar en grupos que comparten domicilio, apoderados o contadores.</p></div>
+  <div class="card"><h2>Por qué la SOFIPO es vulnerable</h2><p>La SOFIPO que atiende a pequeñas empresas otorga crédito comercial, abre cuentas de dispersión y confía en un expediente documental. Si la revisión termina en la integración del expediente, la fachada pasa: los documentos son auténticos, lo falso es la actividad. En SOFIPOS de nivel II a IV, con crédito comercial, arrendamiento y factoraje, se vuelve un problema de integración.</p></div>
+ </div>
+ <div class="card"><h2>Señales de alerta</h2><div class="g2"><div><div class="lbl">En el comportamiento del cliente</div><ul><li>Domicilio virtual o compartido con muchas otras empresas.</li><li>Objeto social amplísimo, sin actividad preponderante clara.</li><li>Constitución reciente, capital mínimo y operación alta desde el primer mes.</li><li>El apoderado también lo es de otros clientes sin relación aparente.</li><li>El representante no conoce el negocio: no sabe quiénes son sus clientes ni proveedores.</li></ul></div><div><div class="lbl">En las operaciones</div><ul><li>Recibe de muchas empresas y paga el mismo día a personas físicas.</li><li>No hay pagos de una operación real: nómina, seguridad social, renta, insumos.</li><li>Flujos circulares entre empresas del mismo grupo.</li><li>Montos incompatibles con su capital social y su antigüedad.</li><li>Retiros en efectivo en una empresa que dice prestar servicios digitales.</li></ul></div></div></div>
+ <div class="g2">
+  <div class="card"><h2>Parámetros de referencia</h2><ul><li>Flujo mensual superior a 20 veces el capital social durante los primeros 6 meses.</li><li>80 % o más de las salidas a personas físicas sin relación laboral acreditada.</li><li>3 o más clientes con el mismo domicilio fiscal o el mismo apoderado.</li></ul><p class="nota">Ilustrativos: cada institución los calibra con su matriz de riesgo.</p></div>
+  <div class="card"><h2>Qué revisar antes de decidir</h2><ul><li>Si la empresa o sus contrapartes aparecen en la lista del artículo 69-B del CFF.</li><li>Quién es el propietario real y si coincide con quien toma las decisiones.</li><li>Coincidencias de domicilio, apoderados, teléfonos y correos con otros clientes.</li><li>Evidencia de operación: visita, página, empleados, facturas de insumos.</li></ul></div>
+ </div>
+ <div class="card"><h2>Cómo narrarlo en el reporte</h2><div class="narr">Persona moral constituida en enero con capital de $50,000, objeto social de consultoría. De febrero a mayo recibió $8.7 millones de 14 personas morales y el mismo día de cada abono transfirió el 92 % a 23 personas físicas sin relación laboral acreditada. No registra pagos de nómina, renta ni proveedores. Comparte domicilio y apoderado con otros dos clientes con el mismo patrón.</div><p class="nota">Narrativa ilustrativa. Referencia: GAFI y Grupo Egmont, Concealment of Beneficial Ownership (2018).</p></div>
+ 
+ 
+ <h2 class="sec">Para practicar</h2><article class="ej"><div class="ctag">Ejercicio del taller · Sesión 1 · caso ficticio</div><h3>E-2 · El expediente vivo de una comercializadora</h3><p>Sociedad de dos meses, capital de $50,000, objeto social sin limitación, domicilio en oficina virtual repetido en otras dos altas, apoderado de seis sociedades del mismo giro, origen declarado como «recursos propios de la operación» y un monto mensual estimado de $4.8 millones.</p><p class="clave"><b>La clave.</b> Siete de diez datos son bandera. El cruce obligado es monto contra capital, antigüedad y actividad: una sociedad de dos meses no tiene operación que haya generado esos recursos.</p></article>
+ <div class="card com"><h2>Lo que aportó el comité</h2><div class="ap"><span class="at reco">Práctica</span>Cruce con fuentes públicas: constancia fiscal contra actividad declarada, representante en otras altas, antigüedad contra monto pretendido, domicilio (existe, es residencial, se repite), presencia digital de la actividad y artículo 69-B del CFF.<div class="who">Criterio de trabajo del taller · sesión 1</div></div><div class="ap"><span class="at senal">Señal</span>En el Radar del comité, sólo una de 14 instituciones la marcó como vista en el último año. Su detección depende del analista, no del sistema.<div class="who">Radar del comité · sesión 3</div></div></div>
+ <div class="g2">
+  <div class="card"><h2>Lo que el manual tiene que resolver</h2><ul><li>Qué se documenta cuando el alta de una persona moral no se concreta (ver Tentativas).</li></ul></div>
+  <div class="card uif"><h2>Para llevar a la UIF</h2><p class="vacio">Sin propuesta específica todavía.</p></div>
+ </div>
+ </section><section class="tip">
+ <div class="banda"><div class="num">03</div><div><div class="kick">Tipología 03</div><h1>Tentativas</h1><p class="lema">El cliente se retira cuando se le pide el origen de los recursos</p></div></div>
+ <div class="franja">
+  <div><span class="chip amb">Digital y sucursales</span> <span class="chip ana">La detecta el analista</span></div>
+  <div><span class="lbl">Delito precedente frecuente</span> Cualquiera</div>
+  <div><span class="lbl">Visto en el último año</span> Comité <b>4/14</b> · Convención <b>3/8</b></div>
+  <div><span class="lbl">Casos en este compendio</span> <b>3</b></div>
+ </div>
+ <div class="g2">
+  <div class="card"><h2>Cómo opera</h2><p>Un cliente o prospecto intenta abrir una cuenta, depositar, invertir o liquidar un crédito y desiste cuando se le pide documentación, se le explica que la operación se reporta o se le aplica un control. A veces regresa con un monto menor, por otro canal o con otra persona como titular.</p></div>
+  <div class="card"><h2>Por qué la SOFIPO es vulnerable</h2><p>Lo que no se concreta casi nunca queda registrado. Si el sistema sólo ve operaciones realizadas, la tentativa no existe para el monitoreo, y la única fuente es el personal de sucursal o el registro del flujo de alta digital.</p></div>
+ </div>
+ <div class="card"><h2>Señales de alerta</h2><div class="g2"><div><div class="lbl">En el comportamiento del cliente</div><ul><li>Abandona el trámite en el momento en que se pide soporte del origen de los recursos.</li><li>Pregunta a partir de qué monto se reporta o se pide identificación.</li><li>Propone que otra persona sea el titular.</li><li>Intenta la misma operación en varias sucursales o canales el mismo día.</li><li>Insiste en pagar en efectivo cuando se le ofrecen otros medios.</li></ul></div><div><div class="lbl">En las operaciones</div><ul><li>Intentos rechazados seguidos de un reintento con monto menor.</li><li>La misma operación dividida entre varias cuentas del mismo grupo.</li><li>Alta digital abandonada en el paso de origen de recursos, con monto declarado alto.</li><li>Liquidación anticipada de crédito cancelada al pedirle el origen del pago.</li><li>Reintentos desde otro dispositivo o con otros datos después de un rechazo.</li></ul></div></div></div>
+ <div class="g2">
+  <div class="card"><h2>Parámetros de referencia</h2><ul><li>3 o más intentos rechazados del mismo cliente o dispositivo en 24 horas.</li><li>Abandono del alta en el paso de origen de recursos con monto declarado alto para el segmento.</li><li>Reintento de la operación con monto menor dentro de las 72 horas siguientes.</li></ul><p class="nota">Ilustrativos: cada institución los calibra con su matriz de riesgo.</p></div>
+  <div class="card"><h2>Qué revisar antes de decidir</h2><ul><li>Si existe una bitácora de operaciones intentadas; sin ella, no hay forma de reportarlas.</li><li>Qué datos dejó el cliente: con frecuencia bastan para vincularlo con otras cuentas.</li><li>Si el personal de sucursal sabe que una tentativa se escala al oficial.</li><li>Si se reintentó por otro canal o con otra persona.</li></ul></div>
+ </div>
+ <div class="card"><h2>Cómo narrarlo en el reporte</h2><div class="narr">Prospecto que el 12 de agosto pretendió abrir una inversión a plazo por $950,000 en efectivo en la sucursal Centro. Al pedírsele el soporte del origen de los recursos, dijo que eran ahorros familiares y se retiró sin firmar. El 14 de agosto una persona con el mismo domicilio intentó la misma apertura por $480,000 en otra sucursal y también desistió. Se registran ambos intentos y se reportan como operación inusual.</div><p class="nota">Narrativa ilustrativa. Referencia: GAFI, Recomendación 20: el reporte comprende las operaciones intentadas, sin importar el monto.</p></div>
+ <h2 class="sec">Casos prácticos</h2><article class="caso real">
+  <div class="caso-h"><span class="cid">C-01</span><div><div class="ctag">Caso del sector · SOFIPO 100 % digital · Sesión 2</div><h3>El prospecto que quería recibir cientos de millones por la venta de un terreno</h3></div></div>
+  <div class="caso-b">
+   <div class="g2">
+    <div><div class="lbl">Contexto</div><p>Un representante legal se acercó a la institución en nombre de una persona física que quería abrir una cuenta para recibir un monto del orden de cientos de millones de pesos. Después, el propio prospecto, con domicilio en una plaza con factores de riesgo geográfico, acudió en persona al corporativo. Explicó que los recursos venían de la venta de un terreno a un organismo público de vivienda.</p><div class="lbl">Cómo se detectó</div><p>El monto pretendido, frente a las características del producto y al modelo digital de la institución, llevó el caso a un análisis reforzado del área de cumplimiento desde la entrevista.</p></div>
+    <div><div class="lbl">Señales</div><ul><li>Actividad económica sin sustento: se declaró independiente, sin giro ni ingresos precisos.</li><li>Expediente incompleto: faltaban la actividad económica, datos de contacto y la constancia de situación fiscal.</li><li>Origen de los recursos no acreditado: ningún documento de la compraventa.</li><li>La historia cambió: primero el pago llegaría directo del comprador; después, a la cuenta de una hermana, que lo transferiría al prospecto.</li><li>Sin coincidencias en listas oficiales; en fuentes abiertas, coincidencias de nombres y apellidos con perfiles ligados en medios a una organización criminal, y riesgo de la zona.</li></ul></div>
+   </div>
+   <div class="lbl">Análisis</div><p>Ningún elemento, analizado por separado, decidía el caso. Las coincidencias en fuentes abiertas no eran verificables ni permitían afirmar un vínculo criminal. Lo relevante fue la convergencia: zona de riesgo, coincidencias onomásticas, falta de documentos, inconsistencia sobre la ruta de los recursos y una desproporción evidente entre el perfil declarado y el monto.</p>
+   <div class="lbl">Qué se decidió</div><p>No se abrió la cuenta ni se recibió el depósito. El análisis, los faltantes documentales y las búsquedas se documentaron en el expediente. El Comité de Comunicación y Control resolvió y se presentó reporte de operación inusual. No aplicaba reporte de 24 horas porque no hubo coincidencia con la Lista de Personas Bloqueadas. Los nombres encontrados en la investigación se incorporaron a la lista interna restrictiva de la institución.</p>
+   <div class="leccion"><b>Lección para el sector.</b> Conocer al cliente no es integrar documentos ni consultar listas: es entender quién es, qué hace, de dónde vienen sus recursos y si la operación es razonable para su perfil. No aparecer en listas no acredita el origen lícito. La primera línea de defensa, bien capacitada y con un criterio claro de escalamiento, es el primer control.</div>
+  </div></article><article class="caso tipo">
+  <div class="caso-h"><span class="cid">C-07</span><div><div class="ctag">Caso tipo del comité · SOFIPOS digitales con cuenta simplificada · Sesión 3</div><h3>El cliente que quiso subir de nivel y desapareció</h3></div></div>
+  <div class="caso-b">
+   <div class="g2">
+    <div><div class="lbl">Contexto</div><p>Muchas SOFIPOS abren cuentas simplificadas de hasta 3,000 UDIS para que el alta sea rápida.</p><div class="lbl">Cómo se detectó</div><p>El cliente intenta operar un monto por encima de su nivel. El sistema le pide complementar el expediente o explicar el origen y propósito.</p></div>
+    <div><div class="lbl">Señales</div><ul><li>Monto atípico frente al historial de la cuenta.</li><li>Abandono justo cuando se le pide información sobre el origen.</li><li>La cuenta queda sin operar después del requerimiento.</li></ul></div>
+   </div>
+   <div class="lbl">Análisis</div><p>Abandonar un alta por fricción del servicio no es inusual. La inusualidad aparece cuando el abandono coincide con un cuestionamiento específico sobre origen, propósito o monto. Hay que analizar cómo se había comportado el cliente y qué perfil de riesgo tenía.</p>
+   <div class="lbl">Qué se decidió</div><p>Criterio que se discutió en el comité: valorar reporte de operación inusual con su sustento (era cliente, con perfil y comportamiento conocidos), subir el nivel de riesgo y pedir la debida diligencia completa antes de cualquier otra operación.</p>
+   <div class="leccion"><b>Lección para el sector.</b> Hay dos tentativas distintas: en el alta y en la operación. La segunda es la que suele llegar a reporte, y el manual tiene que fijar el deber ser.</div>
+  </div></article><article class="caso tipo">
+  <div class="caso-h"><span class="cid">C-11</span><div><div class="ctag">Caso tipo del comité · SOFIPO con sucursales (crédito) · Sesión 3</div><h3>El prospecto de crédito que no pasó del primer filtro</h3></div></div>
+  <div class="caso-b">
+   <div class="g2">
+    <div><div class="lbl">Contexto</div><p>En crédito con sucursales, el ejecutivo hace tres preguntas iniciales y entrega la lista de requisitos.</p><div class="lbl">Cómo se detectó</div><p>Si el prospecto no cumple los requisitos, se le descarta antes de abrir folio y de hacer la entrevista.</p></div>
+    <div><div class="lbl">Señales</div><ul><li>No hay expediente ni registro del intento.</li></ul></div>
+   </div>
+   <div class="lbl">Análisis</div><p>La institución no lo considera tentativa ni lo reporta: es un prospecto que no es sujeto de crédito.</p>
+   <div class="lbl">Qué se decidió</div><p>Queda como caso de frontera para el manual.</p>
+   <div class="leccion"><b>Lección para el sector.</b> El manual tiene que distinguir el rechazo comercial ordinario de la tentativa que amerita análisis y registro.</div>
+  </div></article>
+ 
+ 
+ <div class="card com"><h2>Lo que aportó el comité</h2><div class="ap"><span class="at reco">Práctica</span>Hay dos tentativas distintas: en el alta (si el expediente no está completo, el cliente no se da de alta) y en la operación (el cliente con cuenta limitada intenta operar por encima, se le pide información y desiste). La segunda es la que suele llegar a reporte.<div class="who">SOFIPO digital · sesión 3</div></div><div class="ap"><span class="at senal">Señal</span>Abandonar el alta por fricción del servicio no es inusual. La inusualidad aparece cuando el abandono coincide con un cuestionamiento específico: origen, propósito, monto.<div class="who">SOFIPO digital · sesión 3</div></div><div class="ap"><span class="at reco">Práctica</span>Se reporta como operación inusual sin prioridad, con dictamen del Comité de Comunicación y Control; no como reporte de 24 horas si no hay coincidencia con la Lista de Personas Bloqueadas.<div class="who">SOFIPO digital · sesión 3</div></div><div class="ap"><span class="at senal">Señal</span>Con cuentas simplificadas de 3,000 UDIS, varias SOFIPOS digitales ven una tasa alta de abandono justo cuando se pide complementar el expediente para operar más.<div class="who">Dirección AMSOFIPO · sesión 3</div></div><div class="ap"><span class="at reco">Práctica</span>Listas internas: al menos tres instituciones alimentan una lista propia con los hallazgos de tentativas, investigaciones de fraude y requerimientos de la autoridad (excluyendo a las víctimas), incluida el área de crédito.<div class="who">Sesiones 2 y 3</div></div><div class="ap"><span class="at duda">Duda</span>En crédito con sucursales, al prospecto que no cumple requisitos se le descarta antes de abrir folio y no se reporta. ¿Eso es una tentativa?<div class="who">SOFIPO con sucursales · sesión 3</div></div></div>
+ <div class="g2">
+  <div class="card"><h2>Lo que el manual tiene que resolver</h2><ul><li>Qué se conserva de una tentativa: entrevista, documentos pedidos y no entregados, búsquedas y su resultado.</li><li>Cuándo se reporta una relación que nunca existió y cómo se narra sin operación de por medio.</li><li>El deber ser con cuentas simplificadas: el cliente quiere subir de nivel, se le pide información y deja de responder.</li><li>Si las listas internas se recomiendan como práctica del sector.</li></ul></div>
+  <div class="card uif"><h2>Para llevar a la UIF</h2><p>Un campo o código que permita reportar la tentativa como tal, y criterio sobre cómo narrar una relación que no se concretó.</p></div>
+ </div>
+ </section><section class="tip">
+ <div class="banda"><div class="num">04</div><div><div class="kick">Tipología 04</div><h1>Pago anticipado atípico de crédito</h1><p class="lema">El crédito como vehículo para dar apariencia lícita a los recursos</p></div></div>
+ <div class="franja">
+  <div><span class="chip amb">Digital y sucursales</span> <span class="chip sis">La detecta el sistema</span></div>
+  <div><span class="lbl">Delito precedente frecuente</span> Narcotráfico, corrupción, delitos fiscales</div>
+  <div><span class="lbl">Visto en el último año</span> Comité <b>6/14</b> · Convención <b>3/8</b></div>
+  <div><span class="lbl">Casos en este compendio</span> <b>2</b></div>
+ </div>
+ <div class="g2">
+  <div class="card"><h2>Cómo opera</h2><p>El cliente obtiene un crédito y lo liquida en semanas con recursos cuyo origen no justifica. El dinero ilícito entra como pago y el crédito queda como explicación lícita de los bienes o del dinero que el cliente recibió. En su variante cíclica, liquida y pide un crédito nuevo de inmediato.</p></div>
+  <div class="card"><h2>Por qué la SOFIPO es vulnerable</h2><p>La cartera y la captación suelen monitorearse por separado, y un pago anticipado se ve como buena noticia para el área de crédito. Sin un cruce contra el perfil del cliente, la alerta no se genera. Con arrendamiento y factoraje el patrón es el mismo.</p></div>
+ </div>
+ <div class="card"><h2>Señales de alerta</h2><div class="g2"><div><div class="lbl">En el comportamiento del cliente</div><ul><li>Cliente con ingreso declarado bajo que liquida en semanas un crédito a plazo largo.</li><li>Pregunta por penalizaciones de pago anticipado antes de disponer del crédito.</li><li>Pide un crédito nuevo en cuanto liquida el anterior.</li><li>El pago lo hace un tercero sin relación clara con el acreditado.</li><li>Insiste en liquidar en efectivo.</li></ul></div><div><div class="lbl">En las operaciones</div><ul><li>Pagos en efectivo fraccionados en varios días o sucursales.</li><li>Pago desde la cuenta de un tercero o de una empresa ajena al acreditado.</li><li>Liquidación total antes de cumplir la cuarta parte del plazo.</li><li>Varios créditos del mismo grupo liquidados en las mismas fechas.</li><li>Depósitos en garantía que se retiran en cuanto se libera el crédito.</li></ul></div></div></div>
+ <div class="g2">
+  <div class="card"><h2>Parámetros de referencia</h2><ul><li>Liquidación de 50 % o más del saldo antes del 25 % del plazo pactado.</li><li>Pago anticipado superior a 3 veces el ingreso mensual declarado.</li><li>Pago realizado por un tercero no registrado como obligado solidario ni familiar.</li></ul><p class="nota">Ilustrativos: cada institución los calibra con su matriz de riesgo.</p></div>
+  <div class="card"><h2>Qué revisar antes de decidir</h2><ul><li>De dónde viene el dinero del pago, no sólo que el pago se aplicó.</li><li>Quién es el tercero que paga y qué relación tiene con el acreditado.</li><li>El historial: si el cliente ya repitió el ciclo de crédito y liquidación anticipada.</li><li>Si el destino del crédito original coincide con lo declarado.</li></ul></div>
+ </div>
+ <div class="card"><h2>Cómo narrarlo en el reporte</h2><div class="narr">Crédito personal por $300,000 a 36 meses otorgado el 5 de abril a un cliente con ingreso declarado de $18,000 mensuales como empleado. El 28 de mayo se liquidó en su totalidad con tres depósitos en efectivo de $98,000 en dos sucursales. El 2 de junio el cliente solicitó un crédito nuevo por $500,000. No presentó soporte del origen del pago.</div><p class="nota">Narrativa ilustrativa. Referencia: GAFILAT, informes de tipologías regionales de lavado de activos.</p></div>
+ <h2 class="sec">Casos prácticos</h2><article class="caso real">
+  <div class="caso-h"><span class="cid">C-05</span><div><div class="ctag">Caso del sector · SOFIPO con sucursales · Sesión 3</div><h3>El prepago que parecía atípico y tenía explicación</h3></div></div>
+  <div class="caso-b">
+   <div class="g2">
+    <div><div class="lbl">Contexto</div><p>Un cliente de reciente ingreso obtuvo un crédito a 18 meses.</p><div class="lbl">Cómo se detectó</div><p>La alerta de pago anticipado se activó cuando liquidó el crédito en el tercer pago, por más del triple de su ingreso declarado.</p></div>
+    <div><div class="lbl">Señales</div><ul><li>Liquidación en el tercer de 18 pagos (alrededor del 17 % del plazo).</li><li>Monto superior a tres veces el ingreso declarado.</li><li>Cliente de reciente ingreso.</li></ul></div>
+   </div>
+   <div class="lbl">Análisis</div><p>Se recabó la declaración del origen de los recursos y la visita de seguimiento lo confirmó: con el crédito compró un lote de mercancía de temporada, cuya venta pagó el crédito.</p>
+   <div class="lbl">Qué se decidió</div><p>Alerta legítima, descartada con evidencia documentada en el expediente.</p>
+   <div class="leccion"><b>Lección para el sector.</b> Una alerta no es un reporte. Lo que sostiene la decisión, en un sentido o en otro, es la evidencia que se documenta.</div>
+  </div></article>
+ 
+ <h2 class="sec">Para practicar</h2><article class="ej"><div class="ctag">Ejercicio del taller · Sesión 2 · caso ficticio</div><h3>E-3 · La línea de vida de un crédito de $2.4 millones</h3><p>Crédito simple a 36 meses para capital de trabajo. Dos pagos puntuales; luego un tercero sin relación deposita $1.93 millones y se liquida todo a los 74 días (6.8 % del plazo). El origen declarado es la venta de un inmueble sin soporte; el monto equivale a 19 meses del perfil. Tres semanas después, pide un crédito mayor.</p><p class="clave"><b>La clave.</b> Con una regla fija de 30 días, este prepago no alerta. Analizado alerta por alerta, cada evento se descarta; integrado, es una puerta de integración. Se narra el ciclo completo: quién pagó, con qué y qué pidió después.</p></article>
+ <div class="card com"><h2>Lo que aportó el comité</h2><div class="ap"><span class="at param">Parámetro</span>Alerta si el crédito se liquida dentro de los 30 días siguientes al otorgamiento. Simple de configurar; en créditos largos deja pasar liquidaciones tempranas (mes 2 de 36).<div class="who">Una SOFIPO · sesión 2</div></div><div class="ap"><span class="at param">Parámetro</span>Alerta si se liquida antes de que transcurra el 20 % del plazo pactado. Se ajusta a cualquier plazo, pero no distingue quién paga ni con qué.<div class="who">SOFIPO con sucursales · sesión 2</div></div><div class="ap"><span class="at param">Parámetro</span>Umbral según el nivel de riesgo del cliente: alerta si liquida antes del 50 %, 75 % o 90 % del plazo, por nivel. Liga la alerta con la matriz de riesgo; el sentido del escalonamiento está por confirmar.<div class="who">SOFIPO con sucursales · sesión 2</div></div><div class="ap"><span class="at senal">Señal</span>Clientes con el mismo domicilio que hacen pagos anticipados el mismo día sin justificación aparente (cruza con Clientes vinculados).<div class="who">Sesión 3</div></div><div class="ap"><span class="at senal">Señal</span>Es la tipología que más vio el comité en el último año (6 de 14) y la que la Convención señaló como hueco del catálogo: «liquidaciones sin explicaciones o razones congruentes».<div class="who">Radar · Convención y sesión 3</div></div><div class="ap"><span class="at duda">Duda</span>Crédito revolvente: una disposición parcial pagada a los 30 días, ¿es inusual? Si el cliente paga con recursos propios documentados, ¿basta la documentación? Crédito simple dispuesto a fin de mes y liquidado al mes siguiente: ¿qué medidas aplicar?<div class="who">SOFIPO con sucursales · sesión 2</div></div></div>
+ <div class="g2">
+  <div class="card"><h2>Lo que el manual tiene que resolver</h2><ul><li>Qué regla recomienda el manual como criterio mínimo del sector: días, porcentaje del plazo, riesgo × plazo, o saldo-ingreso-ordenante.</li><li>Tratamiento de disposiciones parciales en créditos revolventes.</li></ul></div>
+  <div class="card uif"><h2>Para llevar a la UIF</h2><p>Un código específico para liquidaciones anticipadas sin explicación congruente, hoy forzadas a códigos genéricos de monto o frecuencia.</p></div>
+ </div>
+ </section><section class="tip">
+ <div class="banda"><div class="num">05</div><div><div class="kick">Tipología 05</div><h1>Tercero que opera la cuenta</h1><p class="lema">El titular es formal; quien decide y se beneficia es otra persona</p></div></div>
+ <div class="franja">
+  <div><span class="chip amb">Digital y sucursales</span> <span class="chip ana">La detecta el analista</span></div>
+  <div><span class="lbl">Delito precedente frecuente</span> Lavado de terceros, evasión, corrupción</div>
+  <div><span class="lbl">Visto en el último año</span> Comité <b>4/14</b> · Convención <b>1/8</b></div>
+  <div><span class="lbl">Casos en este compendio</span> <b>1</b></div>
+ </div>
+ <div class="g2">
+  <div class="card"><h2>Cómo opera</h2><p>La cuenta está a nombre de una persona, pero la controla otra: un familiar, un empleado, un prestanombres o un grupo. El titular firma y el tercero opera. El propósito es que el beneficiario real no aparezca en el expediente ni en los reportes.</p></div>
+  <div class="card"><h2>Por qué la SOFIPO es vulnerable</h2><p>En la relación cercana con el cliente, propia de las SOFIPOS con sucursales, es normal que alguien acompañe al titular. En el canal digital, las credenciales se comparten con facilidad. En ambos casos, el expediente describe a quien no es.</p></div>
+ </div>
+ <div class="card"><h2>Señales de alerta</h2><div class="g2"><div><div class="lbl">En el comportamiento del cliente</div><ul><li>El titular llega acompañado y es el acompañante quien habla, pregunta y decide.</li><li>El titular no conoce su saldo ni sus movimientos.</li><li>Los accesos vienen del dispositivo de otra persona que también es cliente.</li><li>Los datos de contacto se cambian a los de un tercero.</li><li>Otorga poderes amplios poco después de abrir la cuenta.</li></ul></div><div><div class="lbl">En las operaciones</div><ul><li>Flujos incompatibles con la ocupación y la edad del titular.</li><li>Transferencias recurrentes a una misma persona sin relación declarada.</li><li>Pagos propios de un negocio que no es del titular.</li><li>Depósitos que hace siempre la misma persona, distinta del titular.</li><li>La cuenta se mueve cuando el titular está fuera, según su propia declaración.</li></ul></div></div></div>
+ <div class="g2">
+  <div class="card"><h2>Parámetros de referencia</h2><ul><li>Un mismo depositante en el 70 % o más de los abonos de una cuenta de persona física.</li><li>Dispositivo de acceso compartido con otro cliente que no es familiar declarado.</li><li>Volumen mensual superior a 5 veces el ingreso declarado durante 3 meses.</li></ul><p class="nota">Ilustrativos: cada institución los calibra con su matriz de riesgo.</p></div>
+  <div class="card"><h2>Qué revisar antes de decidir</h2><ul><li>Identificación del propietario real, con la pregunta hecha y documentada, no sólo la casilla.</li><li>Quién está presente en las visitas y quién opera en los canales digitales.</li><li>La relación entre el titular y quien deposita o recibe.</li><li>Si el mismo tercero aparece en otras cuentas.</li></ul></div>
+ </div>
+ <div class="card"><h2>Cómo narrarlo en el reporte</h2><div class="narr">Cuenta de ahorro de una persona de 74 años, jubilada, con pensión de $9,500 mensuales. De enero a junio recibió 41 depósitos por $1.2 millones, 36 de ellos realizados por la misma persona, que acompaña a la titular a sucursal y responde por ella. Los fondos se transfieren a una empresa de la que el acompañante es socio.</div><p class="nota">Narrativa ilustrativa. Referencia: GAFI, Recomendaciones 10 y 24 (debida diligencia y beneficiario final).</p></div>
+ <h2 class="sec">Casos prácticos</h2><article class="caso real">
+  <div class="caso-h"><span class="cid">C-08</span><div><div class="ctag">Caso del sector · SOFIPO · Sesión 3</div><h3>La inversión fondeada desde cuentas que no eran del cliente</h3></div></div>
+  <div class="caso-b">
+   <div class="g2">
+    <div><div class="lbl">Contexto</div><p>Un cliente constituyó una inversión.</p><div class="lbl">Cómo se detectó</div><p>El monitoreo de depósitos fraccionados (umbral de referencia de $100,000) mostró que la inversión se fondeó con varios depósitos.</p></div>
+    <div><div class="lbl">Señales</div><ul><li>Diversos depósitos para fondear una sola inversión.</li><li>Ninguno provenía de cuentas propias del cliente.</li></ul></div>
+   </div>
+   <div class="lbl">Análisis</div><p>Quien aporta los recursos no es el titular: hay que identificar a los ordenantes y su relación con el cliente.</p>
+   <div class="lbl">Qué se decidió</div><p>Caso aportado por escrito al comité; la ficha recoge el patrón para el manual.</p>
+   <div class="leccion"><b>Lección para el sector.</b> Fraccionar el fondeo desde cuentas de terceros es una señal de tercero que opera la cuenta y de estructuración por debajo de umbral.</div>
+  </div></article>
+ 
+ 
+ <div class="card com"><h2>Lo que aportó el comité</h2><div class="ap"><span class="at senal">Señal</span>La más votada en la sesión 1 («uso de terceros no relacionados», 3 votos) y vista por 4 de 14 instituciones en el Radar del comité, sobre todo con sucursales.<div class="who">Sesión 1 y Radar · sesión 3</div></div></div>
+ <div class="g2">
+  <div class="card"><h2>Lo que el manual tiene que resolver</h2><ul><li>Aún no tiene sesión propia en el taller: candidata para la sesión de diciembre.</li></ul></div>
+  <div class="card uif"><h2>Para llevar a la UIF</h2><p class="vacio">Sin propuesta específica todavía.</p></div>
+ </div>
+ </section><section class="tip">
+ <div class="banda"><div class="num">06</div><div><div class="kick">Tipología 06</div><h1>Suplantación e identidad sintética</h1><p class="lema">Cuentas y créditos abiertos con una identidad que no es la del cliente</p></div></div>
+ <div class="franja">
+  <div><span class="chip dig">Canal digital</span> <span class="chip sis">La detecta el sistema</span></div>
+  <div><span class="lbl">Delito precedente frecuente</span> Fraude, robo de identidad</div>
+  <div><span class="lbl">Visto en el último año</span> Comité <b>4/14</b> · Convención <b>—</b></div>
+  <div><span class="lbl">Casos en este compendio</span> <b>4</b></div>
+ </div>
+ <div class="g2">
+  <div class="card"><h2>Cómo opera</h2><p>En la suplantación se usan los datos y documentos de una persona real sin su conocimiento. En la identidad sintética se combinan datos reales (una CURP válida, por ejemplo) con otros falsos para crear a alguien que no existe. Con ellas se abren cuentas mula o se obtiene crédito que nunca se paga.</p></div>
+  <div class="card"><h2>Por qué la SOFIPO es vulnerable</h2><p>La identificación no presencial depende de la calidad de la verificación biométrica, de la consulta a la fuente emisora y del control del dispositivo. Las herramientas para falsificar rostros y documentos son cada vez más baratas y accesibles. El comité reportó también la variante presencial, en sucursal.</p></div>
+ </div>
+ <div class="card"><h2>Señales de alerta</h2><div class="g2"><div><div class="lbl">En el comportamiento del cliente</div><ul><li>Selfie o prueba de vida con indicios de pantalla, máscara o imagen generada.</li><li>Credencial con inconsistencias de formato, fuente o fotografía.</li><li>Correo creado días antes de la solicitud.</li><li>Múltiples intentos fallidos de validación biométrica.</li><li>Dispositivo emulado, con permisos alterados o con historial de otras identidades.</li></ul></div><div><div class="lbl">En las operaciones</div><ul><li>Solicitud de crédito por el monto máximo desde el primer día.</li><li>Dispersión inmediata del crédito o de los primeros abonos.</li><li>Sin actividad ordinaria: ningún pago de servicios ni consumo propio.</li><li>Primer incumplimiento en el primer pago.</li><li>La misma cara asociada a nombres distintos.</li></ul></div></div></div>
+ <div class="g2">
+  <div class="card"><h2>Parámetros de referencia</h2><ul><li>3 o más intentos fallidos de prueba de vida en una misma solicitud.</li><li>Dispositivo asociado a 2 o más identidades distintas en 30 días.</li><li>Correo o teléfono con menos de 30 días de antigüedad en solicitudes de crédito.</li></ul><p class="nota">Ilustrativos: cada institución los calibra con su matriz de riesgo.</p></div>
+  <div class="card"><h2>Qué revisar antes de decidir</h2><ul><li>Validación contra la fuente emisora de la identificación y de la CURP.</li><li>Resultados de la prueba de vida y del cotejo biométrico, no sólo si pasó o no.</li><li>Historial del dispositivo y de la red desde la que se solicitó.</li><li>Si la persona suplantada ya presentó una reclamación.</li></ul></div>
+ </div>
+ <div class="card"><h2>Cómo narrarlo en el reporte</h2><div class="narr">Solicitud de crédito digital del 9 de julio por $45,000, aprobada tras dos intentos fallidos de prueba de vida. El mismo dispositivo se utilizó entre el 1 y el 10 de julio para solicitar crédito con otras tres identidades. El crédito se dispersó a una cuenta de otra institución en 20 minutos y no se pagó la primera amortización.</div><p class="nota">Narrativa ilustrativa. Referencia: GAFI, Guidance on Digital Identity (2020).</p></div>
+ <h2 class="sec">Casos prácticos</h2><article class="caso real">
+  <div class="caso-h"><span class="cid">C-02</span><div><div class="ctag">Caso del sector · SOFIPO 100 % digital · Sesión 4</div><h3>La persona políticamente expuesta que no correspondía a su credencial</h3></div></div>
+  <div class="caso-b">
+   <div class="g2">
+    <div><div class="lbl">Contexto</div><p>En un alta no presencial, la solicitud llegó con el nombre de una persona políticamente expuesta, poco común.</p><div class="lbl">Cómo se detectó</div><p>El screening generó una posible coincidencia con la lista de PEP. Al validar que no se tratara de una homonimia, el analista contrastó el expediente con la información pública de esa persona.</p></div>
+    <div><div class="lbl">Señales</div><ul><li>Edad: la persona PEP rondaba los 60 años; la credencial correspondía a una persona joven.</li><li>Fotografía: no coincidía con la información pública de la persona.</li><li>Elementos de seguridad: faltaban relieves y características de seguridad.</li><li>Plantilla: el formato de la credencial no correspondía al tipo que se suponía emitido.</li></ul></div>
+   </div>
+   <div class="lbl">Análisis</div><p>La coincidencia en listas no cerró el análisis: obligó a corroborar la identidad. Las inconsistencias apuntaban a que quien pretendía operar no era la persona del nombre. La persona PEP era la víctima.</p>
+   <div class="lbl">Qué se decidió</div><p>Se detuvo la relación. El Comité de Comunicación y Control decidió no presentar reporte de operación inusual, porque el reporte habría quedado asociado a la persona suplantada y no a quien intentó suplantarla, de quien no había identidad cierta. La institución reforzó el alta digital, creó un área de prevención de fraudes y adoptó herramientas especializadas: búsqueda de la fotografía en su propia base de clientes y bases de proveedores con imágenes de presuntos suplantadores.</p>
+   <div class="leccion"><b>Lección para el sector.</b> El reporte, tal como existe hoy, no tiene una vía para describir al suplantador sin señalar a la víctima. Es la pregunta central que el sector lleva a la UIF (ver la postura del sector en esta misma tipología).</div>
+  </div></article><article class="caso real">
+  <div class="caso-h"><span class="cid">C-03</span><div><div class="ctag">Caso del sector · SOFIPO con promotores · Sesión 4</div><h3>El promotor que pasaba la biometría con su propia cara</h3></div></div>
+  <div class="caso-b">
+   <div class="g2">
+    <div><div class="lbl">Contexto</div><p>Los clientes eran reales y necesitaban su cuenta. El promotor les pedía sólo la credencial y completaba él el alta.</p><div class="lbl">Cómo se detectó</div><p>La institución identificó que la biometría registrada no correspondía a los titulares: el promotor usaba fotografías, copias de las identificaciones o su propio rostro para pasar las pruebas.</p></div>
+    <div><div class="lbl">Señales</div><ul><li>La misma biometría asociada a varios titulares distintos.</li><li>Pruebas de vida hechas con fotografías o copias.</li><li>Altas concentradas en un mismo promotor.</li></ul></div>
+   </div>
+   <div class="lbl">Análisis</div><p>Hubo suplantación en el proceso de alta, pero los clientes actuaron de buena fe: confiaron en el promotor y operaban sus propias cuentas.</p>
+   <div class="lbl">Qué se decidió</div><p>Se bloquearon las cuentas de inmediato. Se volvió a hacer el alta completa con cada cliente y se reactivaron las que quedaron regularizadas. Se tomaron medidas contra el promotor y se reforzaron los parámetros de las validaciones biométricas y de calidad de la información.</p>
+   <div class="leccion"><b>Lección para el sector.</b> No toda suplantación tiene un cliente con dolo detrás: a veces la falla está en el canal. La respuesta es corregir el expediente y el control, no sólo reportar.</div>
+  </div></article><article class="caso modus">
+  <div class="caso-h"><span class="cid">C-09</span><div><div class="ctag">Modus operandi reportado · Todo el sector · Sesión 4</div><h3>Actas de nacimiento recientes en las últimas fojas</h3></div></div>
+  <div class="caso-b">
+   <div class="g2">
+    <div><div class="lbl">Contexto</div><p>Modus operandi compartido con la asociación en una sesión de prevención de fraude con una representación diplomática.</p><div class="lbl">Cómo se detectó</div><p>Se asientan actas de nacimiento originales en las últimas fojas de los libros del registro. Con esa acta se tramitan credencial y demás documentos, todos originales.</p></div>
+    <div><div class="lbl">Señales</div><ul><li>Credencial de reciente expedición de una persona adulta (por ejemplo, de 50 años) con registro de nacimiento muy reciente.</li><li>Número de foja al final del libro.</li></ul></div>
+   </div>
+   <div class="lbl">Análisis</div><p>El documento es auténtico; lo falso es la identidad. La validación documental por sí sola no lo detecta.</p>
+   <div class="lbl">Qué se decidió</div><p>Incorporar a la validación del alta el cruce de la fecha de registro del acta contra la edad y la fecha de emisión de la credencial.</p>
+   <div class="leccion"><b>Lección para el sector.</b> Los controles tienen que buscar incongruencias entre documentos auténticos, no sólo falsificaciones.</div>
+  </div></article><article class="caso modus">
+  <div class="caso-h"><span class="cid">C-10</span><div><div class="ctag">Modus operandi reportado · Todo el sector · Sesión 4</div><h3>Nacionalidad obtenida por un reconocimiento de paternidad</h3></div></div>
+  <div class="caso-b">
+   <div class="g2">
+    <div><div class="lbl">Contexto</div><p>Modus operandi compartido en la misma sesión de prevención de fraude.</p><div class="lbl">Cómo se detectó</div><p>Personas extranjeras buscan a madres solteras cuyos hijos no tienen padre registrado, hacen el reconocimiento y con ello obtienen la nacionalidad y documentos mexicanos originales.</p></div>
+    <div><div class="lbl">Señales</div><ul><li>Documentación mexicana completa y auténtica de una persona que no se comunica en español.</li><li>Ausencia de vínculos o arraigo consistentes con la nacionalidad declarada.</li></ul></div>
+   </div>
+   <div class="lbl">Análisis</div><p>La documentación es legal; sólo la entrevista puede revelar la incongruencia.</p>
+   <div class="lbl">Qué se decidió</div><p>Valorar, en el alta presencial o en la entrevista digital, preguntas o frases sencillas en español cuando la persona declara nacionalidad mexicana adquirida.</p>
+   <div class="leccion"><b>Lección para el sector.</b> La entrevista sigue siendo un control, incluso en el canal digital.</div>
+  </div></article>
+ <div class="postura">
+ <h2 class="sec">La postura del sector: ¿cómo se reporta una suplantación?</h2>
+ <p>El caso C-02 abrió el debate más intenso del taller. Éstas son las cuatro posturas que se plantearon en el comité. Se presentan sin atribución y sin pronunciarse por una: la Comisión las somete al criterio de la autoridad.</p>
+ <div class="g2">
+  <div class="pos"><div class="pn">1</div><h3>No reportar</h3><p>Evita que el reporte recaiga en la víctima. Se fortalecen los controles de alta y la decisión del Comité queda asentada en actas.</p><p class="cons"><b>A considerar:</b> la autoridad no recibe información de un intento de suplantación.</p></div>
+  <div class="pos"><div class="pn">2</div><h3>Reportar con aclaración</h3><p>Se presenta el reporte y en la descripción se aclara que no fue posible establecer la identidad del sujeto porque los documentos eran apócrifos.</p><p class="cons"><b>A considerar:</b> los datos de identificación del reporte siguen siendo los de la víctima.</p></div>
+  <div class="pos"><div class="pn">3</div><h3>Informar el patrón</h3><p>Se informa a la autoridad el patrón detectado (identidades usadas por terceros) sin dirigir el reporte contra la víctima.</p><p class="cons"><b>A considerar:</b> requiere que la autoridad defina la vía para hacerlo.</p></div>
+  <div class="pos"><div class="pn">4</div><h3>Bloquear y repetir el alta</h3><p>Cuando el cliente actuó de buena fe (caso C-03), se bloquea la cuenta, se repite el alta y se toman medidas contra quien manipuló el proceso.</p><p class="cons"><b>A considerar:</b> sólo aplica cuando el titular es real y quiere la relación.</p></div>
+ </div>
+ <div class="card"><h2>Controles que ya usa el sector</h2><ul>
+  <li>Buscar la fotografía del solicitante en la base propia, para detectar a la misma persona con otro nombre.</li>
+  <li>Revisión manual de los resultados del proveedor para eliminar falsos negativos.</li>
+  <li>Rechazar selfies con el mismo fondo, CURP con observaciones administrativas y cambios de un dígito hechos para no coincidir con listas.</li>
+  <li>Validar teléfonos, correos y dominios de reciente creación.</li>
+  <li>Cruzar la fecha de registro del acta de nacimiento contra la edad y la credencial (caso C-09).</li>
+  <li>Coordinar PLD con el área de prevención de fraudes: cada una tiene una pieza del rompecabezas.</li>
+  <li>Dejar en la metodología de la institución las políticas para no celebrar operaciones y para cancelar cuentas.</li>
+ </ul></div>
+ <div class="pregunta"><div class="lbl">Las preguntas para la UIF</div>
+  <p>¿Cómo espera la UIF que se reporte una suplantación, para que el reporte describa al presunto suplantador y no recaiga en la persona suplantada?</p>
+  <p>¿Qué hace la institución si reporta y después la persona suplantada reclama? En el sector ya hay víctimas que aparecen en incumplimiento en varias instituciones a la vez.</p>
+  <p>¿Cómo pueden las instituciones compartir patrones de suplantación sin compartir datos personales?</p>
+ </div>
+</div>
+ 
+ <div class="card com"><h2>Lo que aportó el comité</h2><div class="ap"><span class="at senal">Señal</span>Cuentas abiertas con bases de datos robadas: identidades verídicas, pero no es la persona real quien abrió la cuenta.<div class="who">SOFIPO digital · sesión 3</div></div><div class="ap"><span class="at senal">Señal</span>Suplantación presencial en sucursal con identificaciones falsificadas y biometría o validaciones físicas simuladas.<div class="who">SOFIPO con sucursales · sesión 3</div></div><div class="ap"><span class="at senal">Señal</span>Vista por 4 de 14 instituciones en el Radar del comité, tanto digitales como con sucursales; no se esperaba tan presente en el sector.<div class="who">Radar · sesión 3</div></div><div class="ap"><span class="at reco">Práctica</span>Posturas sobre el reporte: no reportar para no afectar a la víctima, documentándolo en actas; reportar aclarando en la descripción que no se pudo establecer la identidad porque los documentos eran apócrifos; o informar el patrón a la autoridad sin dirigir el reporte contra la víctima.<div class="who">Debate del comité · sesión 4</div></div><div class="ap"><span class="at reco">Práctica</span>Controles del sector: buscar la fotografía en la base propia (la misma persona con otro nombre), rechazar selfies con el mismo fondo, bloquear CURP con observaciones, detectar cambios de un dígito para no coincidir con listas y validar teléfonos, correos y dominios de reciente creación.<div class="who">SOFIPOS digitales · sesión 4</div></div><div class="ap"><span class="at senal">Señal</span>Actas de nacimiento originales asentadas recientemente en las últimas fojas de un libro, que dan origen a credenciales recientes de personas adultas.<div class="who">Sesión 4</div></div><div class="ap"><span class="at reco">Práctica</span>Coordinar PLD con el área de prevención de fraudes: cada una tiene una pieza del rompecabezas.<div class="who">Sesión 4</div></div><div class="ap"><span class="at duda">Duda</span>¿Qué hace la institución si reporta y después la persona suplantada reclama? Ya hay víctimas en incumplimiento en varias instituciones a la vez.<div class="who">Dirección AMSOFIPO · sesión 4</div></div></div>
+ <div class="g2">
+  <div class="card"><h2>Lo que el manual tiene que resolver</h2><ul><li>Qué evidencia mínima debe respaldar el análisis de una posible suplantación.</li><li>Cómo compartir patrones de alerta entre instituciones sin exponer datos personales.</li></ul></div>
+  <div class="card uif"><h2>Para llevar a la UIF</h2><p>Cómo reportar una suplantación para que el reporte describa al presunto suplantador y no recaiga en la persona suplantada. El comité señaló dos comportamientos que el catálogo no describe: identidades verídicas usadas por otra persona y suplantación presencial con validaciones simuladas.</p></div>
+ </div>
+ </section><section class="tip">
+ <div class="banda"><div class="num">07</div><div><div class="kick">Tipología 07</div><h1>Clientes vinculados no declarados</h1><p class="lema">Varias personas que aparentan ser independientes y operan como grupo</p></div></div>
+ <div class="franja">
+  <div><span class="chip amb">Digital y sucursales</span> <span class="chip sis">La detecta el sistema</span></div>
+  <div><span class="lbl">Delito precedente frecuente</span> Fraccionamiento, redes de mulas, prestanombres</div>
+  <div><span class="lbl">Visto en el último año</span> Comité <b>0/14</b> · Convención <b>2/8</b></div>
+  <div><span class="lbl">Casos en este compendio</span> <b>2</b></div>
+ </div>
+ <div class="g2">
+  <div class="card"><h2>Cómo opera</h2><p>Clientes que no declaran relación entre sí comparten teléfono, domicilio, correo, dispositivo, cuenta de retiro o beneficiarios. Por separado, cada uno se ve normal. Juntos, fraccionan una operación, forman una red de cuentas de paso o esconden a un mismo beneficiario.</p></div>
+  <div class="card"><h2>Por qué la SOFIPO es vulnerable</h2><p>El monitoreo por cliente no ve al grupo. Si la institución no cruza datos de contacto, domicilio y dispositivo entre expedientes, el patrón sólo lo encuentra un analista por casualidad.</p></div>
+ </div>
+ <div class="card"><h2>Señales de alerta</h2><div class="g2"><div><div class="lbl">En el comportamiento del cliente</div><ul><li>El mismo domicilio para personas sin parentesco declarado.</li><li>El mismo promotor o referidor para un grupo de altas en pocos días.</li><li>Los mismos beneficiarios designados en cuentas de personas distintas.</li><li>Clientes que llegan juntos y realizan operaciones idénticas.</li><li>El mismo teléfono o correo registrado en varios expedientes.</li></ul></div><div><div class="lbl">En las operaciones</div><ul><li>Operaciones similares en las mismas fechas y por montos parecidos.</li><li>Fondos de varias cuentas que convergen en una sola cuenta destino.</li><li>La suma del grupo rebasa un umbral que ninguna cuenta rebasa sola.</li><li>Transferencias cruzadas entre las cuentas del grupo sin motivo aparente.</li><li>Pagos de créditos de unos con recursos de otros.</li></ul></div></div></div>
+ <div class="g2">
+  <div class="card"><h2>Parámetros de referencia</h2><ul><li>2 o más clientes sin parentesco declarado que comparten teléfono, correo o dispositivo.</li><li>5 o más cuentas que transfieren a un mismo destino en 30 días.</li><li>Operaciones del grupo que, sumadas, rebasan el umbral de reporte de la institución.</li></ul><p class="nota">Ilustrativos: cada institución los calibra con su matriz de riesgo.</p></div>
+  <div class="card"><h2>Qué revisar antes de decidir</h2><ul><li>Un análisis de vínculos por dato compartido, no sólo por nombre.</li><li>La exposición consolidada del grupo.</li><li>Si el promotor o referidor aparece en otros grupos.</li><li>Si procede pedir la declaración de la relación o el propietario real.</li></ul></div>
+ </div>
+ <div class="card"><h2>Cómo narrarlo en el reporte</h2><div class="narr">Seis clientes personas físicas dados de alta entre el 2 y el 6 de mayo por el mismo referidor, sin parentesco declarado, con dos domicilios y un mismo teléfono. Cada uno recibió menos de $50,000 durante mayo; en conjunto, $1.9 millones. El 88 % se transfirió a una misma cuenta destino. Se reportan las seis cuentas en un solo reporte con la descripción del grupo.</div><p class="nota">Narrativa ilustrativa. Referencia: GAFI, Recomendaciones 10 y 20; análisis de redes como buena práctica de monitoreo.</p></div>
+ <h2 class="sec">Casos prácticos</h2><article class="caso real">
+  <div class="caso-h"><span class="cid">C-04</span><div><div class="ctag">Caso del sector · SOFIPO con sucursales · Sesiones 4 y 5</div><h3>La pensionada con efectivo y un familiar ya reportado</h3></div></div>
+  <div class="caso-b">
+   <div class="g2">
+    <div><div class="lbl">Contexto</div><p>Una cliente con perfil de pensionada hacía depósitos recurrentes en efectivo por montos significativos, que después pasaban a inversión a plazo.</p><div class="lbl">Cómo se detectó</div><p>Al revisar sus operaciones se encontró una relación familiar directa con una persona previamente reportada por la institución por operaciones inusuales con manejo de efectivo en montos elevados. Ese vínculo no estaba considerado en su expediente.</p></div>
+    <div><div class="lbl">Señales</div><ul><li>Parentesco directo con un cliente previamente reportado.</li><li>Efectivo recurrente incompatible con el perfil económico declarado.</li><li>Explicaciones distintas sobre el origen de los recursos en distintos momentos de la relación.</li><li>Ninguna documentación que acreditara la procedencia de los fondos.</li></ul></div>
+   </div>
+   <div class="lbl">Análisis</div><p>Se revisaron beneficiarios y relaciones familiares registradas, se cruzó contra los clientes reportados, se compararon las declaraciones históricas de la cliente, se hizo visita domiciliaria y se pidió soporte documental. El riesgo no venía del volumen sino de la relación con un cliente ya reportado.</p>
+   <div class="lbl">Qué se decidió</div><p>Debida diligencia reforzada, análisis conjunto de ambos perfiles y escalamiento al Comité de Comunicación y Control.</p>
+   <div class="leccion"><b>Lección para el sector.</b> Cruzar a los clientes contra los que la propia institución ya reportó revela riesgos que no se ven cliente por cliente. Es un control que pocas instituciones tienen automatizado.</div>
+  </div></article>
+ 
+ <h2 class="sec">Para practicar</h2><article class="ej"><div class="ctag">Ejercicio del taller · Sesión 3 · caso ficticio</div><h3>E-5 · ¿Quién está conectado?</h3><p>Seis altas de la misma semana. Cliente por cliente, ninguno rebasa $50,000 al mes. Al cruzar datos, cuatro comparten promotor, teléfono o domicilio y envían a la misma cuenta destino; juntos suman cerca de $191,500. Un quinto comparte sólo un domicilio.</p><p class="clave"><b>La clave.</b> Se reporta al grupo en un solo reporte. Al cliente que comparte un solo dato se le analiza, pero no se le mete al grupo por inercia.</p></article>
+ <div class="card com"><h2>Lo que aportó el comité</h2><div class="ap"><span class="at senal">Señal</span>«Domicilio coincidente + beneficiario en común.»<div class="who">Comité · sesión 1</div></div><div class="ap"><span class="at senal">Señal</span>Parentesco directo con personas previamente reportadas por la institución; recursos que convergen en productos de familiares.<div class="who">SOFIPO con sucursales · sesión 4</div></div><div class="ap"><span class="at senal">Señal</span>Clientes con el mismo domicilio que hacen pagos anticipados de crédito el mismo día.<div class="who">Sesión 3</div></div><div class="ap"><span class="at duda">Duda</span>Hay instituciones cuyo sistema no cruza información entre expedientes, sólo dentro de cada cliente.<div class="who">Una SOFIPO · sesión 3</div></div><div class="ap"><span class="at reco">Práctica</span>La CNBV ya solicita la base de clientes en sus auditorías y hace estos cruces de domicilio y teléfono; de las coincidencias pide expedientes y análisis.<div class="who">Facilitación · sesión 3</div></div></div>
+ <div class="g2">
+  <div class="card"><h2>Lo que el manual tiene que resolver</h2><ul><li>Qué cruces mínimos debe hacer el sistema entre expedientes.</li><li>Cómo se integra a un cliente al grupo sin hacerlo por inercia (comparte un solo dato).</li></ul></div>
+  <div class="card uif"><h2>Para llevar a la UIF</h2><p>Que el layout permita describir a un grupo de clientes en un solo reporte.</p></div>
+ </div>
+ </section><section class="tip">
+ <div class="banda"><div class="num">08</div><div><div class="kick">Tipología 08</div><h1>Cuentas dormidas que se reactivan</h1><p class="lema">Una cuenta sin movimiento que de pronto mueve montos altos</p></div></div>
+ <div class="franja">
+  <div><span class="chip amb">Digital y sucursales</span> <span class="chip sis">La detecta el sistema</span></div>
+  <div><span class="lbl">Delito precedente frecuente</span> Toma de cuenta, venta de cuentas, fraude</div>
+  <div><span class="lbl">Visto en el último año</span> Comité <b>0/14</b> · Convención <b>1/8</b></div>
+  <div><span class="lbl">Casos en este compendio</span> <b>0</b></div>
+ </div>
+ <div class="g2">
+  <div class="card"><h2>Cómo opera</h2><p>Una cuenta sin actividad durante meses o años se reactiva con movimientos fuertes. Puede ser que la cuenta se vendió o se prestó, que un tercero tomó el control (cambió credenciales y contacto) o que el titular la usa para algo que no corresponde a su perfil.</p></div>
+  <div class="card"><h2>Por qué la SOFIPO es vulnerable</h2><p>Las SOFIPOS tienen carteras grandes de cuentas de ahorro con saldos bajos y poca actividad. Son cuentas con historial, lo que les da apariencia de confianza, y rara vez tienen un monitoreo específico para la reactivación.</p></div>
+ </div>
+ <div class="card"><h2>Señales de alerta</h2><div class="g2"><div><div class="lbl">En el comportamiento del cliente</div><ul><li>Cambio de teléfono o correo al mismo tiempo que la reactivación.</li><li>Primer acceso desde un dispositivo nuevo después de un largo periodo sin actividad.</li><li>El titular no acude a sucursal ni responde en el contacto registrado previamente.</li><li>Solicitud de aumento de límites en los días posteriores a la reactivación.</li><li>Información de perfil actualizada con datos que no corresponden al historial.</li></ul></div><div><div class="lbl">En las operaciones</div><ul><li>Primer movimiento, después de la inactividad, por un monto alto.</li><li>Patrón de cuenta de paso: entra y sale en horas.</li><li>Retiros inmediatos en cajero o transferencias a cuentas nuevas.</li><li>Varias cuentas dormidas que se reactivan en la misma semana.</li><li>Abonos de ordenantes con los que el titular nunca había operado.</li></ul></div></div></div>
+ <div class="g2">
+  <div class="card"><h2>Parámetros de referencia</h2><ul><li>Movimiento superior a 10 veces el promedio histórico en una cuenta con 12 meses o más sin actividad.</li><li>Cambio de contacto y primer movimiento con menos de 7 días de diferencia.</li><li>3 o más cuentas dormidas reactivadas desde la misma red o dispositivo.</li></ul><p class="nota">Ilustrativos: cada institución los calibra con su matriz de riesgo.</p></div>
+  <div class="card"><h2>Qué revisar antes de decidir</h2><ul><li>Contacto con el titular por el medio registrado antes del cambio.</li><li>Reautenticación antes de liberar operaciones de monto alto.</li><li>Si hay otras cuentas reactivadas con el mismo patrón.</li><li>Si se trata de una toma de cuenta: en ese caso el titular también es víctima.</li></ul></div>
+ </div>
+ <div class="card"><h2>Cómo narrarlo en el reporte</h2><div class="narr">Cuenta de ahorro sin movimientos desde febrero de 2023. El 3 de septiembre se cambiaron el teléfono y el correo desde un dispositivo nuevo. Entre el 4 y el 8 de septiembre recibió 17 transferencias por $268,000 de ordenantes con los que nunca había operado y se retiraron $262,000 en cajeros de tres ciudades. El titular desconoce los movimientos.</div><p class="nota">Narrativa ilustrativa. Referencia: GAFI, Illicit Financial Flows from Cyber-Enabled Fraud (2023).</p></div>
+ 
+ 
+ 
+ 
+ <div class="g2">
+  <div class="card"><h2>Lo que el manual tiene que resolver</h2><ul><li>Pendiente de casos del comité.</li></ul></div>
+  <div class="card uif"><h2>Para llevar a la UIF</h2><p class="vacio">Sin propuesta específica todavía.</p></div>
+ </div>
+ </section><section class="tip">
+ <div class="banda"><div class="num">09</div><div><div class="kick">Tipología 09 · del taller</div><h1>Beneficiario controlador oculto</h1><p class="lema">El expediente está completo en lo formal y no llega al dueño del dinero</p></div></div>
+ <div class="franja">
+  <div><span class="chip amb">Digital y sucursales</span> <span class="chip ana">La detecta el analista</span></div>
+  <div><span class="lbl">Delito precedente frecuente</span> Lavado de terceros, corrupción</div>
+  <div><span class="lbl">Visto en el último año</span> Comité <b>—</b> · Convención <b>—</b></div>
+  <div><span class="lbl">Casos en este compendio</span> <b>1</b></div>
+ </div>
+ <div class="g2">
+  <div class="card"><h2>Cómo opera</h2><p>Esquemas de propiedad en capas, fideicomisos y testaferros como accionistas o representantes separan la propiedad legal de la titularidad real. El 25 % es un umbral, no la definición: también es beneficiario controlador quien ejerce el control de hecho (nombra o remueve a la mayoría del órgano de administración, impone decisiones o recibe el beneficio económico) aunque no aparezca en el capital.</p></div>
+  <div class="card"><h2>Por qué la SOFIPO es vulnerable</h2><p>Si el expediente se cierra en el porcentaje accionario, la tipología pasa completa. La deficiencia en identificar al propietario real ha generado multas en el sector.</p></div>
+ </div>
+ <div class="card"><h2>Señales de alerta</h2><div class="g2"><div><div class="lbl">En el comportamiento del cliente</div><ul><li>Accionistas o representantes que se repiten entre clientes distintos.</li><li>Quien firma y opera no es quien aparece como dueño.</li><li>Resistencia o demora al pedir el organigrama de propiedad.</li><li>Perfil económico del supuesto controlador incongruente con el tamaño de la estructura.</li></ul></div><div><div class="lbl">En las operaciones</div><ul><li>Cadena de propiedad de tres o más niveles sin explicación de negocio.</li><li>Un fideicomiso o vehículo extranjero en medio de la cadena.</li></ul></div></div></div>
+ <div class="g2">
+  
+  <div class="card"><h2>Qué revisar antes de decidir</h2><ul><li>Organigrama de propiedad y control firmado, no sólo el acta constitutiva.</li><li>Identificación de la persona física en el último eslabón, y el camino recorrido documentado.</li><li>Lo que no se pudo obtener: la imposibilidad de llegar al beneficiario es en sí un hallazgo reportable.</li><li>Control de facto: poderes amplios, firmas autorizadas, quién recibe los rendimientos.</li></ul></div>
+ </div>
+ 
+ 
+ 
+ <h2 class="sec">Para practicar</h2><article class="ej"><div class="ctag">Ejercicio del taller · Sesión 2 · caso ficticio</div><h3>E-4 · Cinco capas hasta el dueño</h3><p>Una S.A. de C.V. con expediente completo; su socio al 98 % es una S.A.P.I.; el 76 % de ésta lo tiene un fideicomiso; el fideicomitente es una sociedad de una jurisdicción que no publica accionistas; al final, una persona física con 0 % del capital nombra al órgano de administración, firma las cuentas y recibe los rendimientos.</p><p class="clave"><b>La clave.</b> Ninguna revisión basada sólo en el 25 % encuentra al beneficiario controlador. Si la cadena se corta, esa imposibilidad es un hallazgo que se documenta y se valora para reporte.</p></article>
+ <div class="card com"><h2>Lo que aportó el comité</h2><div class="ap"><span class="at reco">Práctica</span>Cruzar a los intermediarios contra otras altas de la propia institución: los testaferros se repiten.<div class="who">Criterio de trabajo del taller · sesión 2</div></div></div>
+ <div class="g2">
+  <div class="card"><h2>Lo que el manual tiene que resolver</h2><ul><li>Hasta qué capa llega hoy la debida diligencia de cada institución y qué se hace cuando el cliente no puede o no quiere documentar la estructura.</li></ul></div>
+  <div class="card uif"><h2>Para llevar a la UIF</h2><p class="vacio">Sin propuesta específica todavía.</p></div>
+ </div>
+ </section><section class="tip">
+ <div class="banda gris"><div class="num">★</div><div><div class="kick">Apartados transversales</div><h1>Listas, reporte y lo que dice el Radar</h1><p class="lema">Lo que aplica a todas las tipologías</p></div></div>
+ <h2 class="sec">Reporte de 24 horas y reporte de operación inusual</h2>
+ <table class="tbl"><thead><tr><th></th><th>Reporte de 24 horas</th><th>Reporte de operación inusual</th></tr></thead><tbody>
+  <tr><td><b>Qué lo dispara</b></td><td>Coincidencia con la Lista de Personas Bloqueadas</td><td>Sospecha razonada: el comportamiento no cuadra con el perfil</td></tr>
+  <tr><td><b>Requiere lista</b></td><td>Sí</td><td>No. Basta el análisis de la institución y su apetito de riesgo</td></tr>
+  <tr><td><b>En el caso C-01</b></td><td>No aplicaba: no hubo coincidencia</td><td>Sí, por dictamen del Comité</td></tr></tbody></table>
+ <p class="nota">Criterio de trabajo del taller. Cada institución lo confirma contra las disposiciones que le aplican.</p>
+ <h2 class="sec">Listas y jurisdicciones</h2>
+ <div class="g2"><div class="card"><h2>24 horas no es lo mismo que inusual</h2><p>El reporte de 24 horas lo dispara una coincidencia con la Lista de Personas Bloqueadas. Si la persona no está en listas pero el análisis genera sospecha, procede reporte de operación inusual: el apetito de riesgo y el análisis son de la institución.</p></div><div class="card"><h2>Las listas no coinciden entre sí</h2><p>Hay jurisdicciones fuera del GAFI que siguen en la lista de la Unión Europea y otras en lista gris del GAFI que la UE no incorpora. Una matriz que mira una sola fuente queda corta.</p></div><div class="card"><h2>Fuentes abiertas</h2><p>No aparecer en listas no acredita el origen lícito. Las coincidencias en medios no son concluyentes solas, pero se valoran con el resto. Hoy la búsqueda es manual en varias instituciones; hay proveedores que la integran.</p></div><div class="card"><h2>Cuba, 2026</h2><p>Programa de sanciones con efectos secundarios para instituciones financieras extranjeras: exposición posible sin nexo con el sistema financiero estadounidense.</p></div></div>
+ <div class="card"><h2>Listas internas</h2><p>Varias instituciones del comité alimentan listas internas restrictivas con los hallazgos de sus investigaciones, los casos de fraude y los requerimientos de la autoridad, excluyendo a las víctimas. El manual tiene que decidir si lo recomienda como práctica del sector.</p></div>
+ <h2 class="sec">Un reporte que la UIF sí pueda usar</h2>
+ <table class="tbl"><thead><tr><th>Quién</th><th>Qué</th><th>Cómo se detectó</th><th>Por qué es inusual</th><th>Qué se hizo</th></tr></thead><tbody><tr><td>Cliente, perfil declarado, antigüedad, producto y canal.</td><td>Operaciones, montos, número, periodo y contrapartes.</td><td>Alerta del sistema, analista, sucursal o requerimiento.</td><td>La diferencia concreta frente al perfil y a la conducta esperada.</td><td>Consultas, contacto con el cliente, medidas y estado de la relación.</td></tr></tbody></table>
+ <table class="tbl" style="margin-top:10px"><thead><tr><th>Lo que debilita un reporte</th><th>Mejor</th></tr></thead><tbody>
+  <tr><td>«Monto elevado para el perfil del cliente.»</td><td>«$412,300 en 14 días frente a un ingreso declarado de $6,000 mensuales.»</td></tr>
+  <tr><td>Copiar el nombre de la alerta del sistema.</td><td>Describir la conducta que la alerta encontró.</td></tr>
+  <tr><td>Un reporte por cuenta cuando hay una red.</td><td>Describir el grupo y los datos que lo vinculan.</td></tr>
+  <tr><td>«El cliente no justificó.»</td><td>Qué se le pidió, cuándo, qué respondió y qué no presentó.</td></tr>
+  <tr><td>Analizar alerta por alerta y descartar cada una.</td><td>Integrar los eventos en el tiempo y narrar el ciclo completo.</td></tr></tbody></table>
+ <h2 class="sec">Lo que dice el Radar</h2>
+ <div class="g2">
+  <div class="card"><h2>El paso más complicado</h2><div class="rb"><span>Decidir si se reporta</span><span class="mb"><i style="width:50%"></i></span><b>7</b></div><div class="rb"><span>Juntar la evidencia</span><span class="mb"><i style="width:35.714285714285715%"></i></span><b>5</b></div><div class="rb"><span>Detectarlo</span><span class="mb"><i style="width:7.142857142857142%"></i></span><b>1</b></div><div class="rb"><span>Redactar la narrativa para la UIF</span><span class="mb"><i style="width:7.142857142857142%"></i></span><b>1</b></div><div class="rb"><span>Sostenerlo ante la CNBV</span><span class="mb"><i style="width:0%"></i></span><b>—</b></div><div class="rb"><span>Qué hacer con una tentativa</span><span class="mb"><i style="width:0%"></i></span><b>—</b></div></div>
+  <div class="card"><h2>La alerta que más trabajo da y menos resultado</h2><div class="rb"><span>Monto o frecuencia inusual</span><span class="mb"><i style="width:50%"></i></span><b>7</b></div><div class="rb"><span>Operaciones en efectivo</span><span class="mb"><i style="width:28.57142857142857%"></i></span><b>4</b></div><div class="rb"><span>Depósitos de terceros</span><span class="mb"><i style="width:7.142857142857142%"></i></span><b>1</b></div><div class="rb"><span>Coincidencias en listas</span><span class="mb"><i style="width:7.142857142857142%"></i></span><b>1</b></div><div class="rb"><span>Geolocalización o dispositivo</span><span class="mb"><i style="width:7.142857142857142%"></i></span><b>1</b></div></div>
+ </div>
+ <p class="nota">Radar del comité, sesión 3 (14 respuestas). Muestras pequeñas: orientan el manual, no son una estadística del sector. El problema no es detectar: es decidir si se reporta y juntar la evidencia.</p>
+ </section><section class="tip">
+ <div class="banda gris"><div class="num">+</div><div><div class="kick">Para las siguientes ediciones</div><h1>Otros comportamientos que señaló el comité</h1><p class="lema">Candidatos a ficha propia</p></div></div>
+ <div class="g2">
+  <div class="card"><h2>Estructuración por debajo del umbral</h2><p>Depósitos fraccionados para no rebasar los umbrales de alertamiento, incluido el fondeo de inversiones desde cuentas de terceros (caso C-08). El comité la votó para una sesión propia.</p></div>
+  <div class="card"><h2>Recursos de criptoactivos</h2><p>Aunque las SOFIPOS no operan criptoactivos, pueden recibir recursos que el cliente bajó de su cartera. El comité reportó depósitos de stablecoins canalizados por redes de pago con tarjeta, de empresas extranjeras con domicilio fiscal en jurisdicciones de baja imposición.</p></div>
+  <div class="card"><h2>SPEI indirecto y cuentas de tesorería</h2><p>La autoridad ha señalado al sector el riesgo de los clientes de sus clientes: SOFIPOS que dan servicio de SPEI indirecto, o personas morales que usan una cuenta de tesorería para recibir los depósitos de sus propios clientes. La obligación de identificar alcanza a esos terceros.</p></div>
+  <div class="card"><h2>Pagos prendarios</h2><p>Señalado en el Radar como comportamiento que el catálogo no describe.</p></div>
+ </div>
+ <div class="card"><h2>Pendientes de sesión propia en 2027</h2><ul><li>Tercero que opera la cuenta.</li><li>Cuentas dormidas que se reactivan.</li><li>Estructuración por debajo del umbral y recursos de criptoactivos.</li></ul></div>
+ </section><section class="tip">
+ <div class="banda"><div class="num">▲</div><div><div class="kick">Cierre</div><h1>Lo que el sector propone a la UIF</h1><p class="lema">Huecos del catálogo y del reporte, y lo que pedimos a la autoridad</p></div></div>
+ <div class="g3">
+  <div class="card"><h2>Conductas que el catálogo no describe</h2><ul><li>Liquidaciones de crédito sin explicación congruente.</li><li>Cuentas abiertas con identidades verídicas por alguien que no es la persona.</li><li>Suplantación presencial con documentos falsificados y validaciones simuladas.</li><li>Pagos prendarios.</li></ul></div>
+  <div class="card"><h2>Cómo se reporta</h2><ul><li><b>Suplantación:</b> sin que el reporte recaiga en la víctima.</li><li><b>Tentativas:</b> un campo o código para la tentativa y criterio para narrar una relación que no se concretó.</li><li><b>Grupos:</b> un solo reporte que describa a varios clientes vinculados.</li><li><b>Prepago:</b> un código para liquidaciones anticipadas sin explicación.</li><li><b>Campos del reporte:</b> los que hoy obligan a forzar un código.</li></ul></div>
+  <div class="card"><h2>Lo que pedimos a la UIF</h2><ul><li>¿Las tipologías coinciden con lo que ve en el sector? ¿Cuál nos recomienda desarrollar?</li><li>¿Qué espera de la dictaminación de una operación y qué evidencia quiere ver?</li><li>¿Qué dos o tres puntos deben fortalecer las SOFIPOS?</li></ul></div>
+ </div>
+ <h2 class="sec">Siguientes pasos</h2>
+ <div class="g3">
+  <div class="card"><h2>Talleres</h2><p>Dictaminación de operaciones y reporte de operaciones, con la UIF o la CNBV. Aprobados por la Comisión en la sesión 4.</p></div>
+  <div class="card"><h2>Presentación del manual</h2><p>En el desayuno previo a la asamblea de abril de 2027 (por confirmar), con ejemplares impresos para las autoridades y descarga abierta.</p></div>
+  <div class="card"><h2>La Comisión sigue</h2><p>Sesiones el segundo jueves de cada mes. Cualquier oficial puede enviar un caso en Word, sin formato: la Comisión lo incorpora anónimo.</p></div>
+ </div>
+ <div class="legal">Material del Taller de Tipologías de AMSOFIPO, elaborado con fines exclusivamente didácticos y de capacitación. No constituye asesoría jurídica, regulatoria o de cumplimiento, ni sustituye el criterio del oficial de cumplimiento de cada institución, ni representa la postura de autoridad alguna. Los casos se describen de forma anónima y generalizada; los ejercicios son ficticios. Fuentes: Ley de Ahorro y Crédito Popular y sus Disposiciones de carácter general; CFF art. 69-B; GAFI, Recomendaciones 10, 20 y 24; GAFI, Illicit Financial Flows from Cyber-Enabled Fraud (2023); GAFI y Grupo Egmont, Concealment of Beneficial Ownership (2018); GAFI, Guidance on Digital Identity (2020); GAFILAT, informes de tipologías; Compendio de Tipologías para SOFIPOs (11ª Convención). Desarrollado por 360educa y Lexquo.</div>
+ </section>
+</body></html>
